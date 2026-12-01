@@ -1,7 +1,7 @@
 [
   {
     "id": "fitout",
-    "image": "p-kempinski.webp",
+    "image": "team-future.webp",
     "focus": "50% 45%",
     "title": {
       "en": "Fit-Out & Decoration",
@@ -12,8 +12,8 @@
       "ar": "التصميم · النجارة · تسليم مفتاح"
     },
     "summary": {
-      "en": "Interior fit-out from design through to handover — offices, retail, hospitality and homes.",
-      "ar": "تنفيذ الديكور الداخلي من التصميم حتى التسليم — مكاتب ومتاجر ومنشآت ضيافة ومساكن."
+      "en": "Interior fit-out from design through to handover: offices, retail, hospitality and homes.",
+      "ar": "تنفيذ الديكور الداخلي من التصميم حتى التسليم: مكاتب ومتاجر ومنشآت ضيافة ومساكن."
     },
     "paragraphs": [
       {
@@ -54,7 +54,7 @@
   },
   {
     "id": "finishes",
-    "image": "p-dughayther.webp",
+    "image": "plant-dark.webp",
     "focus": "50% 50%",
     "title": {
       "en": "Finishing Works",
@@ -65,8 +65,8 @@
       "ar": "التبليط · الدهانات · البلاستر"
     },
     "summary": {
-      "en": "Tiling, painting, plaster, wallpaper and wood flooring — the trades that decide how a project looks.",
-      "ar": "التبليط والدهانات والبلاستر وورق الجدران والأرضيات الخشبية — التخصصات التي تحدد مظهر المشروع."
+      "en": "Tiling, painting, plaster, wallpaper and wood flooring: the trades that decide how a project looks.",
+      "ar": "التبليط والدهانات والبلاستر وورق الجدران والأرضيات الخشبية: التخصصات التي تحدد مظهر المشروع."
     },
     "paragraphs": [
       {
@@ -123,8 +123,8 @@
     },
     "paragraphs": [
       {
-        "en": "We carry out reinforced carpentry and steel works inside buildings — formwork, fixed timber elements and fabricated steel sections.",
-        "ar": "ننفذ أعمال النجارة والحدادة المسلحة داخل المباني — الطوبار والعناصر الخشبية الثابتة والمقاطع المعدنية المصنعة."
+        "en": "We carry out reinforced carpentry and steel works inside buildings: formwork, fixed timber elements and fabricated steel sections.",
+        "ar": "ننفذ أعمال النجارة والحدادة المسلحة داخل المباني: الطوبار والعناصر الخشبية الثابتة والمقاطع المعدنية المصنعة."
       },
       {
         "en": "The work is measured, fabricated and installed by the same crews that finish the space around it.",
@@ -176,12 +176,12 @@
     },
     "paragraphs": [
       {
-        "en": "We install and maintain air-conditioning, ventilation and air filtration systems — ductwork, grilles, diffusers, indoor and outdoor units.",
-        "ar": "نركّب ونصون أنظمة التكييف والتهوية وتنقية الهواء — مجاري الهواء والفتحات والناشرات والوحدات الداخلية والخارجية."
+        "en": "We install and maintain air-conditioning, ventilation and air filtration systems: ductwork, grilles, diffusers, indoor and outdoor units.",
+        "ar": "نركّب ونصون أنظمة التكييف والتهوية وتنقية الهواء: مجاري الهواء والفتحات والناشرات والوحدات الداخلية والخارجية."
       },
       {
-        "en": "In this climate cooling is not comfort, it is the condition for a space to be used at all — so systems are balanced and commissioned, not just installed.",
-        "ar": "في هذا المناخ لا يُعد التبريد رفاهية بل شرطاً لاستخدام المكان أصلاً — لذا تُوزَن الأنظمة وتُشغَّل، لا أن تُركَّب فحسب."
+        "en": "In this climate cooling is not comfort, it is the condition for a space to be used at all, so systems are balanced and tested, not just installed.",
+        "ar": "في هذا المناخ لا يُعد التبريد رفاهية بل شرطاً لاستخدام المكان أصلاً، لذا تُوزَن الأنظمة وتُشغَّل، لا أن تُركَّب فحسب."
       }
     ],
     "points": [
@@ -229,8 +229,8 @@
     },
     "paragraphs": [
       {
-        "en": "We install and maintain electromechanical equipment — pumps, motors, control panels and the plant that keeps a building running.",
-        "ar": "نركّب ونصون المعدات الكهروميكانيكية — المضخات والمحركات ولوحات التحكم والتجهيزات التي تُبقي المبنى يعمل."
+        "en": "We install and maintain electromechanical equipment: pumps, motors, control panels and the plant that keeps a building running.",
+        "ar": "نركّب ونصون المعدات الكهروميكانيكية: المضخات والمحركات ولوحات التحكم والتجهيزات التي تُبقي المبنى يعمل."
       },
       {
         "en": "Equipment is installed to the manufacturer's requirements and handed over with the documentation needed to maintain it.",
@@ -282,8 +282,8 @@
     },
     "paragraphs": [
       {
-        "en": "We install, repair and maintain electrical fittings and fixtures — lighting, sockets, switches, containment and distribution within the building.",
-        "ar": "نركّب ونصلح ونصون التمديدات والتركيبات الكهربائية — الإنارة والمقابس والمفاتيح ومسارات الكابلات والتوزيع داخل المبنى."
+        "en": "We install, repair and maintain electrical fittings and fixtures: lighting, sockets, switches, containment and distribution within the building.",
+        "ar": "نركّب ونصلح ونصون التمديدات والتركيبات الكهربائية: الإنارة والمقابس والمفاتيح ومسارات الكابلات والتوزيع داخل المبنى."
       },
       {
         "en": "Work is carried out to approved drawings and handed over tested, so faults are found before the client finds them.",
@@ -335,7 +335,7 @@
     },
     "paragraphs": [
       {
-        "en": "We cut, core and trench the routes that services run through — then make good, so the finish does not show where the work was done.",
+        "en": "We cut, core and trench the routes that services run through, then make good, so the finish does not show where the work was done.",
         "ar": "نقوم بالقص والتثقيب وحفر القنوات التي تمر بها الخدمات، ثم نعيد الترميم بحيث لا يظهر أثر العمل في التشطيب النهائي."
       },
       {

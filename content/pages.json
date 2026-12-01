@@ -2,8 +2,8 @@
   "home": {
     "heroImage": "hero-plant.webp",
     "heroEyebrow": {
-      "en": "Fit-Out · Finishes · Electromechanical — Dubai, U.A.E.",
-      "ar": "ديكور · تشطيبات · أعمال كهروميكانيكية — دبي، الإمارات"
+      "en": "Fit-Out · Finishes · Electromechanical · Dubai, UAE",
+      "ar": "ديكور · تشطيبات · أعمال كهروميكانيكية · دبي، الإمارات"
     },
     "heroLine1": {
       "en": "We build",
@@ -18,8 +18,8 @@
       "ar": "تستحقه دبي"
     },
     "heroLead": {
-      "en": "Rukn Al Taqadum delivers interior fit-out, finishing works and electromechanical installation across Dubai — decoration, tiling, painting, carpentry, air-conditioning and building maintenance, under one licence and one team.",
-      "ar": "تنفذ ركن التقدم أعمال الديكور الداخلي والتشطيبات والتركيبات الكهروميكانيكية في أنحاء دبي — الديكور والتبليط والدهانات والنجارة والتكييف وصيانة المباني، برخصة واحدة وفريق واحد."
+      "en": "Rukn Al Taqadum delivers interior fit-out, finishing works and electromechanical installation across Dubai: decoration, tiling, painting, carpentry, air-conditioning and building maintenance, under one licence and one team.",
+      "ar": "تنفذ ركن التقدم أعمال الديكور الداخلي والتشطيبات والتركيبات الكهروميكانيكية في أنحاء دبي: الديكور والتبليط والدهانات والنجارة والتكييف وصيانة المباني، برخصة واحدة وفريق واحد."
     },
     "aboutTitle": {
       "en": "One contractor.",
@@ -110,8 +110,8 @@
       "ar": "التقدم."
     },
     "heroLead": {
-      "en": "A Dubai contractor licensed for fit-out, finishing works, electromechanical installation and maintenance — delivered by one accountable team.",
-      "ar": "مقاول في دبي مرخّص لأعمال الديكور والتشطيبات والتركيبات الكهروميكانيكية والصيانة — ينفذها فريق واحد مسؤول."
+      "en": "A Dubai contractor licensed for fit-out, finishing works, electromechanical installation and maintenance, delivered by one accountable team.",
+      "ar": "مقاول في دبي مرخّص لأعمال الديكور والتشطيبات والتركيبات الكهروميكانيكية والصيانة، ينفذها فريق واحد مسؤول."
     },
     "storyTitle": {
       "en": "Based in Dubai.",
@@ -127,12 +127,12 @@
         "ar": "ركن التقدم للمقاولات ش.ذ.م.م مرخّصة من دائرة الاقتصاد والسياحة في دبي (رخصة رقم 1013459) وتعمل في أنحاء الإمارات العربية المتحدة."
       },
       {
-        "en": "The company shares engineering teams, suppliers and a project record with Advanced Engineering House, the group's Saudi contractor established in 2018.",
-        "ar": "تتشارك الشركة الفرق الهندسية والموردين وسجل المشاريع مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية التي تأسست عام 2018."
+        "en": "The company shares engineering teams and suppliers with Advanced Engineering House, the group's Saudi contractor established in 2018.",
+        "ar": "تتشارك الشركة الفرق الهندسية والموردين مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية التي تأسست عام 2018."
       },
       {
-        "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations, fuel stations, gyms and private homes: work where the mechanical, electrical and fire systems matter as much as the walls around them.",
-        "ar": "ويحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء ومحطات الوقود والأندية الرياضية والمنازل الخاصة: أعمال تكون فيها الأنظمة الميكانيكية والكهربائية وأنظمة الحريق بأهمية الجدران المحيطة بها."
+        "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations, fuel stations, gyms and private homes: work where the mechanical and electrical systems matter as much as the walls around them.",
+        "ar": "ويحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء ومحطات الوقود والأندية الرياضية والمنازل الخاصة: أعمال تكون فيها الأنظمة الميكانيكية والكهربائية بأهمية الجدران المحيطة بها."
       }
     ],
     "storyImage": "mep-pipes.webp",
@@ -237,8 +237,8 @@
       "ar": "يبدأ هنا."
     },
     "tagline": {
-      "en": "Interior fit-out, finishing works and electromechanical contracting across the United Arab Emirates — licensed in Dubai since 2022.",
-      "ar": "الديكور الداخلي والتشطيبات والمقاولات الكهروميكانيكية في أنحاء الإمارات — مرخّصة في دبي منذ 2022."
+      "en": "Interior fit-out, finishing works and electromechanical contracting across the United Arab Emirates, licensed in Dubai since 2022.",
+      "ar": "الديكور الداخلي والتشطيبات والمقاولات الكهروميكانيكية في أنحاء الإمارات، مرخّصة في دبي منذ 2022."
     }
   }
 }
