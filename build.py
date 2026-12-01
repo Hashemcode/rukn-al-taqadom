@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site builder for Rukn Al Taqadom Construction & Engineering.
+"""Static site builder for Rukn Al Taqadum Contracting.
 English pages -> dist/, Arabic (RTL) pages -> dist/ar/.
 Content lives in this file as (en, ar) pairs."""
 import html, json, re, shutil, urllib.parse
@@ -270,7 +270,7 @@ def footer(lang, a):
     </div>
     <div class="foot-mega" aria-hidden="true">{L(('RUKN AL TAQADOM', 'ركن التقدم'))}</div>
     <div class="foot-bar">
-      <span>© <span data-year>2026</span> {L(('Rukn Al Taqadom Construction & Engineering L.L.C. All rights reserved.', 'ركن التقدم للمقاولات والهندسة ذ.م.م. جميع الحقوق محفوظة.'))}</span>
+      <span>© <span data-year>2026</span> {L(('Rukn Al Taqadum Contracting L.L.C. All rights reserved.', 'ركن التقدم للمقاولات ش.ذ.م.م. جميع الحقوق محفوظة.'))}</span>
       <span>{L(CITY)} · {L(('United Arab Emirates', 'الإمارات العربية المتحدة'))}</span>
     </div>
   </div>
@@ -550,7 +550,7 @@ def page_about(lang, a):
 """
     body = re.sub(r"<!--opt:showQuote-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if P.get("showQuote", True) else "", body, flags=re.S)
     body = re.sub(r"<!--opt:groupProjects-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if SHOW_GROUP_PROJECTS else "", body, flags=re.S)
-    return (L(("About Us | Rukn Al Taqadom Construction & Engineering", "من نحن | ركن التقدم للمقاولات والهندسة")),
+    return (L(("About Us | Rukn Al Taqadum Contracting", "من نحن | ركن التقدم للمقاولات")),
             L(("Dubai-based MEP and engineering contractor, the UAE company of an engineering group working since 2018.", "مقاول أنظمة كهروميكانيكية وهندسة مقره دبي، وهو الشركة الإماراتية لمجموعة هندسية تعمل منذ 2018.")), body)
 
 
@@ -610,8 +610,8 @@ def page_experience(lang, a):
 {cta(lang)}
 </main>
 """
-    return (L(("Group experience | Rukn Al Taqadom Construction & Engineering", "خبرة المجموعة | ركن التقدم للمقاولات والهندسة")),
-            L(("Rukn Al Taqadom's team brings experience from group projects across hospitals, hotels, factories, power stations and private homes.", "يحمل فريق ركن التقدم خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة.")), body)
+    return (L(("Group experience | Rukn Al Taqadum Contracting", "خبرة المجموعة | ركن التقدم للمقاولات")),
+            L(("Rukn Al Taqadum's team brings experience from group projects across hospitals, hotels, factories, power stations and private homes.", "يحمل فريق ركن التقدم خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة.")), body)
 
 
 def page_projects(lang, a):
@@ -650,7 +650,7 @@ def page_projects(lang, a):
 {cta(lang)}
 </main>
 """
-    return (L(("Projects | Rukn Al Taqadom Construction & Engineering", "المشاريع | ركن التقدم للمقاولات والهندسة")),
+    return (L(("Projects | Rukn Al Taqadum Contracting", "المشاريع | ركن التقدم للمقاولات")),
             L(("Our group's project record: Kempinski Al Othman Hotel, King Fahad Hospital, Quarter Hotel, Gulf Cryo factory, DHL warehouses and Aramco Al-Safaniyah.", "سجل مشاريع مجموعتنا: فندق كمبينسكي العثمان ومستشفى الملك فهد وفندق كوارتر ومصنع جالف كرايو ومستودعات DHL ومشروع السفانية لأرامكو.")), body)
 
 
@@ -684,7 +684,7 @@ def page_contact(lang, a):
       data-sending="{L(('Sending…', 'جارٍ الإرسال…'))}" data-ok="{L(('Thank you, your message has been sent. We will be in touch shortly.', 'شكراً لك، تم إرسال رسالتك وسنتواصل معك قريباً.'))}"
       data-err="{L(('Could not send automatically, so your email app will open instead.', 'تعذر الإرسال تلقائياً، لذا سيتم فتح تطبيق البريد لديك.'))}">
       <h2 class="display h3" style="font-size:clamp(30px,3vw,44px);font-weight:800">{L(('Request a proposal', 'اطلب عرض سعر'))}</h2>
-      <input type="hidden" name="_subject" value="New website enquiry: Rukn Al Taqadom">
+      <input type="hidden" name="_subject" value="New website enquiry: Rukn Al Taqadum">
       <input type="hidden" name="_cc" value="{EMAIL_2}">
       <input type="hidden" name="_template" value="table">
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -701,7 +701,7 @@ def page_contact(lang, a):
 </section>
 </main>
 """
-    return (L(("Contact | Rukn Al Taqadom Construction & Engineering, Dubai", "تواصل معنا | ركن التقدم للمقاولات والهندسة، دبي")),
+    return (L(("Contact | Rukn Al Taqadum Contracting, Dubai", "تواصل معنا | ركن التقدم للمقاولات، دبي")),
             L(("Contact Rukn Al Taqadum Contracting in Dubai for fit-out, finishing works, air-conditioning and maintenance enquiries.", "تواصل مع ركن التقدم للمقاولات في دبي لاستفسارات الديكور والتشطيبات والتكييف والصيانة.")), body)
 
 
