@@ -1,9 +1,9 @@
 {
   "home": {
-    "heroImage": "p-quarter-hotel.webp",
+    "heroImage": "hero-plant.webp",
     "heroEyebrow": {
-      "en": "MEP · Fire Protection · Infrastructure — Dubai, U.A.E.",
-      "ar": "أنظمة كهروميكانيكية · حماية من الحريق · بنية تحتية — دبي، الإمارات"
+      "en": "MEP · Fire Protection · Infrastructure · Dubai, UAE",
+      "ar": "أنظمة كهروميكانيكية · حماية من الحريق · بنية تحتية · دبي، الإمارات"
     },
     "heroLine1": {
       "en": "We build",
@@ -18,8 +18,8 @@
       "ar": "تستحقه دبي"
     },
     "heroLead": {
-      "en": "Rukn Al Taqadom delivers mechanical, electrical, fire-protection and infrastructure works across the Emirates — one contractor from first drawing to final commissioning, backed by a group record of delivered hospitals, hotels, factories and residences.",
-      "ar": "تنفذ ركن التقدم الأعمال الميكانيكية والكهربائية وأنظمة الحماية من الحريق والبنية التحتية في أنحاء الإمارات — مقاول واحد من أول مخطط حتى التشغيل النهائي، مدعوماً بسجل مجموعة من المستشفيات والفنادق والمصانع والمساكن المنجزة."
+      "en": "Rukn Al Taqadom delivers mechanical, electrical, fire-protection and infrastructure works across the UAE: one contractor from first drawing to final handover, with a team that brings group experience from hospitals, hotels, factories and homes.",
+      "ar": "تنفذ ركن التقدم الأعمال الميكانيكية والكهربائية وأنظمة الحماية من الحريق والبنية التحتية في أنحاء الإمارات: مقاول واحد من أول مخطط حتى التسليم النهائي، بفريق يحمل خبرة المجموعة في المستشفيات والفنادق والمصانع والمنازل."
     },
     "aboutTitle": {
       "en": "One contractor.",
@@ -35,12 +35,12 @@
         "ar": "ركن التقدم للمقاولات والهندسة شركة مقاولات مقرها دبي تعمل في أنحاء الإمارات العربية المتحدة، وتنفذ الأعمال الميكانيكية والكهربائية والسباكة وأنظمة الحماية من الحريق والبنية التحتية ضمن عقد واحد."
       },
       {
-        "en": "We are the Emirates arm of the same group as Advanced Engineering House, which means our site teams draw on an engineering record built across hospitals, hotels, factories, power stations and private residences.",
-        "ar": "نحن ذراع المجموعة في الإمارات، المجموعة نفسها التي تضم بيت الهندسة المتقدمة، ما يعني أن فرقنا في الموقع تستند إلى سجل هندسي بُني عبر مستشفيات وفنادق ومصانع ومحطات كهرباء ومساكن خاصة."
+        "en": "We are the UAE company of the engineering group behind Advanced Engineering House, which has been working since 2018. Our team brings experience from group projects across hospitals, hotels, factories, power stations and private homes.",
+        "ar": "نحن الشركة الإماراتية للمجموعة الهندسية التي تقف خلف بيت الهندسة المتقدمة، والتي تعمل منذ عام 2018. ويحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة."
       },
       {
-        "en": "Every client arrives with different constraints — a programme, a budget, an operating building that cannot stop. Our job is to absorb those constraints and still hand over on time.",
-        "ar": "يأتي كل عميل بقيود مختلفة — برنامج زمني، أو ميزانية، أو مبنى تشغيلي لا يمكن إيقافه. مهمتنا استيعاب هذه القيود والتسليم في الموعد رغمها."
+        "en": "Every client arrives with different constraints: a programme, a budget, an operating building that cannot stop. Our job is to absorb those constraints and still hand over on time.",
+        "ar": "يأتي كل عميل بقيود مختلفة: برنامج زمني، أو ميزانية، أو مبنى تشغيلي لا يمكن إيقافه. مهمتنا استيعاب هذه القيود والتسليم في الموعد رغمها."
       }
     ],
     "aboutImage": "mep-ceiling.webp",
@@ -51,8 +51,8 @@
           "ar": "المعاينة والتسعير"
         },
         "text": {
-          "en": "We study the drawings and the site, then price the work line by line — no surprises later.",
-          "ar": "ندرس المخططات والموقع، ثم نسعّر الأعمال بنداً بنداً — دون مفاجآت لاحقاً."
+          "en": "We study the drawings and the site, then price the work line by line, so there are no surprises later.",
+          "ar": "ندرس المخططات والموقع، ثم نسعّر الأعمال بنداً بنداً، دون مفاجآت لاحقاً."
         }
       },
       {
@@ -81,8 +81,8 @@
           "ar": "التسليم والصيانة"
         },
         "text": {
-          "en": "Testing, commissioning and documentation — then a maintenance contract if you want the asset protected.",
-          "ar": "الاختبار والتشغيل والتوثيق — ثم عقد صيانة إن أردت حماية الأصل."
+          "en": "Testing, handover and documentation, then a maintenance contract if you want the asset protected.",
+          "ar": "الاختبار والتسليم والتوثيق، ثم عقد صيانة إن أردت حماية الأصل."
         }
       }
     ],
@@ -91,13 +91,13 @@
       "ar": "نفضّل خسارة مناقصة على خسارة ثقة عميل ببرنامج زمني لا نستطيع الالتزام به. ما نسعّره هو ما ننفّذه، وما ننفّذه نقف خلفه."
     },
     "quoteBy": {
-      "en": "Management — Rukn Al Taqadom",
-      "ar": "الإدارة — ركن التقدم"
+      "en": "Rukn Al Taqadom management",
+      "ar": "إدارة ركن التقدم"
     },
     "showSectors": true,
     "showSteps": true,
-    "showQuote": true,
-    "showPartners": true
+    "showQuote": false,
+    "showPartners": false
   },
   "about": {
     "heroImage": "team-future.webp",
@@ -110,8 +110,8 @@
       "ar": "التقدم."
     },
     "heroLead": {
-      "en": "A Dubai contractor built on an engineering group's record — mechanical, electrical, fire-protection and infrastructure systems delivered by one accountable team.",
-      "ar": "مقاول في دبي قائم على سجل مجموعة هندسية — أنظمة ميكانيكية وكهربائية وحماية من الحريق وبنية تحتية ينفذها فريق واحد مسؤول."
+      "en": "A Dubai contractor for mechanical, electrical, fire-protection and infrastructure systems, delivered by one accountable team with group experience behind it.",
+      "ar": "مقاول في دبي للأنظمة الميكانيكية والكهربائية والحماية من الحريق والبنية التحتية، ينفذها فريق واحد مسؤول تدعمه خبرة المجموعة."
     },
     "storyTitle": {
       "en": "Based in Dubai.",
@@ -123,19 +123,19 @@
     },
     "storyText": [
       {
-        "en": "Rukn Al Taqadom Construction & Engineering L.L.C is registered in Dubai and works across the United Arab Emirates as a contractor for MEP, fire protection, infrastructure and maintenance.",
-        "ar": "ركن التقدم للمقاولات والهندسة ذ.م.م شركة مسجلة في دبي وتعمل في أنحاء الإمارات العربية المتحدة كمقاول للأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة."
+        "en": "Rukn Al Taqadom Construction & Engineering L.L.C is based in Dubai and works across the United Arab Emirates as a contractor for MEP, fire protection, infrastructure and maintenance.",
+        "ar": "ركن التقدم للمقاولات والهندسة ذ.م.م شركة مقرها دبي وتعمل في أنحاء الإمارات العربية المتحدة كمقاول للأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة."
       },
       {
-        "en": "The company is the Emirates arm of the group behind Advanced Engineering House, the Saudi engineering contractor established in 2018. The two companies share engineering teams, suppliers and a single project record.",
-        "ar": "الشركة هي ذراع المجموعة في الإمارات، المجموعة التي تقف خلف بيت الهندسة المتقدمة، شركة المقاولات الهندسية السعودية التي تأسست عام 2018. وتتشارك الشركتان الفرق الهندسية والموردين وسجل المشاريع نفسه."
+        "en": "Rukn Al Taqadom is the UAE company of the engineering group behind Advanced Engineering House, the Saudi engineering contractor working since 2018.",
+        "ar": "ركن التقدم هي الشركة الإماراتية للمجموعة الهندسية التي تقف خلف بيت الهندسة المتقدمة، شركة المقاولات الهندسية السعودية التي تعمل منذ عام 2018."
       },
       {
-        "en": "That record spans hospitals, hotels, factories, power stations, fuel stations, gyms and private residences — work where the mechanical, electrical and fire systems matter as much as the walls around them.",
-        "ar": "يمتد هذا السجل ليشمل المستشفيات والفنادق والمصانع ومحطات الكهرباء ومحطات الوقود والأندية الرياضية والمساكن الخاصة — أعمالاً تكون فيها الأنظمة الميكانيكية والكهربائية وأنظمة الحريق بأهمية الجدران المحيطة بها."
+        "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations, fuel stations, gyms and private homes: work where the mechanical, electrical and fire systems matter as much as the walls around them.",
+        "ar": "ويحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء ومحطات الوقود والأندية الرياضية والمنازل الخاصة: أعمال تكون فيها الأنظمة الميكانيكية والكهربائية وأنظمة الحريق بأهمية الجدران المحيطة بها."
       }
     ],
-    "storyImage": "p-gulfcryo.webp",
+    "storyImage": "mep-pipes.webp",
     "values": [
       {
         "title": {
@@ -169,17 +169,18 @@
       }
     ],
     "quote": {
-      "en": "Our success comes from the people on site — the engineers, supervisors and skilled crews who deliver the work every day. We are committed to giving clients the same standard on every project, current and future.",
-      "ar": "نجاحنا يأتي من الأفراد في الموقع — المهندسين والمشرفين والفنيين المهرة الذين ينفذون العمل يومياً. ونلتزم بتقديم المستوى نفسه لعملائنا في كل مشروع، حالياً ومستقبلاً."
+      "en": "Our success comes from the people on site: the engineers, supervisors and skilled crews who deliver the work every day. We are committed to giving clients the same standard on every project, current and future.",
+      "ar": "نجاحنا يأتي من الأفراد في الموقع: المهندسين والمشرفين والفنيين المهرة الذين ينفذون العمل يومياً. ونلتزم بتقديم المستوى نفسه لعملائنا في كل مشروع، حالياً ومستقبلاً."
     },
     "quoteBy": {
-      "en": "Management — Rukn Al Taqadom",
-      "ar": "الإدارة — ركن التقدم"
+      "en": "Rukn Al Taqadom management",
+      "ar": "إدارة ركن التقدم"
     },
     "dubaiAddress": {
       "en": "Dubai, United Arab Emirates",
       "ar": "دبي، الإمارات العربية المتحدة"
-    }
+    },
+    "showQuote": false
   },
   "services": {
     "heroImage": "mep-pipes.webp",
@@ -192,23 +193,23 @@
       "ar": "بعقد واحد."
     },
     "heroLead": {
-      "en": "MEP, fire protection, infrastructure and maintenance — executed by one contractor, so nothing falls between trades.",
-      "ar": "الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة — ينفذها مقاول واحد، فلا يضيع شيء بين التخصصات."
+      "en": "MEP, fire protection, infrastructure and maintenance, executed by one contractor so nothing falls between trades.",
+      "ar": "الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة، ينفذها مقاول واحد فلا يضيع شيء بين التخصصات."
     }
   },
   "projects": {
-    "heroImage": "p-kempinski.webp",
+    "heroImage": "plant-dark.webp",
     "heroLine1": {
-      "en": "Delivered",
-      "ar": "منجزة"
+      "en": "Group",
+      "ar": "خبرة"
     },
     "heroLine2": {
-      "en": "across the Gulf.",
-      "ar": "في أنحاء الخليج."
+      "en": "experience.",
+      "ar": "المجموعة."
     },
     "heroLead": {
-      "en": "The project record of our group — hospitals, hotels, factories, stations and residences, executed by the engineering teams now building in the Emirates.",
-      "ar": "سجل مشاريع مجموعتنا — مستشفيات وفنادق ومصانع ومحطات ومساكن، نفذتها الفرق الهندسية التي تبني اليوم في الإمارات."
+      "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations and private homes. Rukn Al Taqadom's own UAE projects will be listed here as they are completed.",
+      "ar": "يحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة. وستُعرض هنا مشاريع ركن التقدم في الإمارات عند إنجازها."
     }
   },
   "contact": {
@@ -222,8 +223,8 @@
       "ar": "في الإمارات."
     },
     "heroLead": {
-      "en": "Send us the drawings or just the idea. An engineer will come back to you within one working day.",
-      "ar": "أرسل لنا المخططات أو الفكرة فقط، وسيعاود أحد مهندسينا التواصل معك خلال يوم عمل واحد."
+      "en": "Send us the drawings or just the idea, and an engineer will get back to you.",
+      "ar": "أرسل لنا المخططات أو الفكرة فقط، وسيتواصل معك أحد مهندسينا."
     }
   },
   "footer": {
@@ -236,8 +237,8 @@
       "ar": "يبدأ هنا."
     },
     "tagline": {
-      "en": "MEP, fire protection and infrastructure contracting across the United Arab Emirates — the Emirates arm of an engineering group operating since 2018.",
-      "ar": "مقاولات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية في أنحاء الإمارات — ذراع مجموعة هندسية تعمل منذ 2018."
+      "en": "MEP, fire protection and infrastructure contracting across the United Arab Emirates, from the UAE company of an engineering group working since 2018.",
+      "ar": "مقاولات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية في أنحاء الإمارات، من الشركة الإماراتية لمجموعة هندسية تعمل منذ 2018."
     }
   }
 }

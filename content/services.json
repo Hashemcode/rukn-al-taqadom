@@ -12,8 +12,8 @@
       "ar": "الميكانيكا · الكهرباء · السباكة"
     },
     "summary": {
-      "en": "Full mechanical, electrical and plumbing installation — the group's founding discipline.",
-      "ar": "تنفيذ متكامل للأنظمة الميكانيكية والكهربائية والسباكة — التخصص الذي قامت عليه المجموعة."
+      "en": "Full mechanical, electrical and plumbing installation: the group's founding discipline.",
+      "ar": "تنفيذ متكامل للأنظمة الميكانيكية والكهربائية والسباكة: التخصص الذي قامت عليه المجموعة."
     },
     "paragraphs": [
       {
@@ -21,8 +21,8 @@
         "ar": "بدأت مجموعتنا من الأنظمة الكهروميكانيكية. نصمم ونورد ونركّب أنظمة التكييف والتهوية والطاقة والإنارة وإمداد المياه والصرف لمبانٍ بمختلف أحجامها."
       },
       {
-        "en": "Because one team carries the work from approved drawings through to commissioning, clashes are resolved on the drawing board instead of on site.",
-        "ar": "ولأن فريقاً واحداً يتابع العمل من المخططات المعتمدة حتى التشغيل، تُحل التعارضات على لوحة التصميم بدلاً من الموقع."
+        "en": "Because one team carries the work from approved drawings through to handover, clashes are resolved on the drawing board instead of on site.",
+        "ar": "ولأن فريقاً واحداً يتابع العمل من المخططات المعتمدة حتى التسليم، تُحل التعارضات على لوحة التصميم بدلاً من الموقع."
       }
     ],
     "points": [
@@ -47,8 +47,8 @@
         "ar": "مجاري الهواء والتهوية"
       },
       {
-        "en": "Testing & commissioning",
-        "ar": "الاختبار والتشغيل"
+        "en": "Testing & handover",
+        "ar": "الاختبار والتسليم"
       }
     ]
   },
@@ -127,8 +127,8 @@
         "ar": "ننفذ شبكات الرشاشات وبكرات الخراطيم ومضخات الحريق وأنظمة الكشف والإنذار وأنظمة الإطفاء النظيفة لغرف المولدات وغرف البيانات والمطابخ."
       },
       {
-        "en": "Every system is installed for inspection and approval, with testing and commissioning documented for the authorities.",
-        "ar": "يُنفَّذ كل نظام ليجتاز الفحص والاعتماد، مع توثيق الاختبار والتشغيل للجهات المختصة."
+        "en": "Every system is installed for inspection and approval, with testing documented for the authorities.",
+        "ar": "يُنفَّذ كل نظام ليجتاز الفحص والاعتماد، مع توثيق الاختبارات للجهات المختصة."
       }
     ],
     "points": [
@@ -153,8 +153,8 @@
         "ar": "أنظمة إطفاء المطابخ"
       },
       {
-        "en": "Civil defence approvals",
-        "ar": "اعتمادات الدفاع المدني"
+        "en": "Authority inspection support",
+        "ar": "دعم الفحص لدى الجهات المختصة"
       }
     ]
   },
@@ -171,8 +171,8 @@
       "ar": "الجهد المنخفض · اللوحات · المولدات"
     },
     "summary": {
-      "en": "Power distribution, panels, lighting and standby generation, tested and certified.",
-      "ar": "توزيع الطاقة واللوحات والإنارة والمولدات الاحتياطية، مع الاختبار والاعتماد."
+      "en": "Power distribution, panels, lighting and standby generation, tested and documented.",
+      "ar": "توزيع الطاقة واللوحات والإنارة والمولدات الاحتياطية، مع الاختبار والتوثيق."
     },
     "paragraphs": [
       {
@@ -206,8 +206,8 @@
         "ar": "المولدات الاحتياطية ولوحات التحويل"
       },
       {
-        "en": "Testing & certification",
-        "ar": "الاختبار والاعتماد"
+        "en": "Testing & documentation",
+        "ar": "الاختبار والتوثيق"
       }
     ]
   },
@@ -224,17 +224,17 @@
       "ar": "المبردات · VRF · مجاري الهواء"
     },
     "summary": {
-      "en": "Air conditioning built for Gulf heat — chilled water, VRF, package units and ventilation.",
-      "ar": "تكييف مصمم لحرارة الخليج — المياه المبردة وأنظمة VRF والوحدات المجمعة والتهوية."
+      "en": "Air conditioning built for Gulf heat: chilled water, VRF, package units and ventilation.",
+      "ar": "تكييف مصمم لحرارة الخليج: المياه المبردة وأنظمة VRF والوحدات المجمعة والتهوية."
     },
     "paragraphs": [
       {
-        "en": "In this climate, cooling is not comfort — it is the condition for a building to operate at all. We install chilled-water plants, VRF systems, package units, air handling units and full ventilation networks.",
+        "en": "In this climate, cooling is not comfort: it is the condition for a building to operate at all. We install chilled-water plants, VRF systems, package units, air handling units and full ventilation networks.",
         "ar": "في هذا المناخ لا يُعد التبريد رفاهية، بل شرطاً لتشغيل المبنى أصلاً. ننفذ محطات المياه المبردة وأنظمة VRF والوحدات المجمعة ووحدات مناولة الهواء وشبكات التهوية الكاملة."
       },
       {
-        "en": "Systems are balanced and commissioned so performance on day one matches the design intent — and stays there.",
-        "ar": "تُوزَّن الأنظمة وتُشغَّل بحيث يطابق أداؤها من اليوم الأول ما صُممت لأجله — ويستمر كذلك."
+        "en": "Systems are balanced and tested so performance on day one matches the design intent, and stays there.",
+        "ar": "تُوزَّن الأنظمة وتُختبر بحيث يطابق أداؤها من اليوم الأول ما صُممت لأجله، ويستمر كذلك."
       }
     ],
     "points": [
@@ -277,8 +277,8 @@
       "ar": "البرنامج · التكلفة · الجودة"
     },
     "summary": {
-      "en": "Engineers who plan, cost and control the work — not just execute it.",
-      "ar": "مهندسون يخططون ويقدّرون ويضبطون العمل — لا ينفذونه فحسب."
+      "en": "Engineers who plan, cost and control the work, not just execute it.",
+      "ar": "مهندسون يخططون ويقدّرون ويضبطون العمل، لا ينفذونه فحسب."
     },
     "paragraphs": [
       {

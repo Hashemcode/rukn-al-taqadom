@@ -76,6 +76,10 @@ LEDGER = [(p["name"], p.get("client", {}),
           for p in _projects if not p.get("image")]
 PARTNERS = [(p["logo"], p["name"]) for p in load("partners") if p.get("logo")]
 TOTAL_PROJECTS = len(_projects)
+# Saudi group projects, client names and partner logos stay hidden until the owner approves them in writing
+SHOW_GROUP_PROJECTS = bool(SETTINGS.get("groupProjects", False))
+if not SHOW_GROUP_PROJECTS:
+    NAV[3] = ("projects.html", ("Group experience", "خبرة المجموعة"))
 PG = load("pages")  # editable page wording, photos and section switches
 
 
@@ -253,7 +257,7 @@ def footer(lang, a):
       </div>
       <div><h4>{L(('Navigate', 'تصفح'))}</h4><ul>{nav}</ul></div>
       <div><h4>{L(('Services', 'الخدمات'))}</h4><ul>{svc}</ul></div>
-      <div class="foot-contact"><h4>{L(('Head Office', 'المقر الرئيسي'))} — {L(CITY)}</h4>
+      <div class="foot-contact"><h4>{L(('Head Office', 'المقر الرئيسي'))} · {L(CITY)}</h4>
         <ul>
           <li>{addr(L)}</li>
           <li><a class="ltr" href="tel:+{PHONE_RAW}">{PHONE}</a></li>
@@ -371,15 +375,15 @@ def page_index(lang, a):
     <div class="hero-bottom">
       <p class="lead">{L(H['heroLead'])}</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="projects.html">{L(('Explore our projects', 'استكشف مشاريعنا'))} {ARROW}</a>
+        <a class="btn btn-primary" href="{'projects.html' if SHOW_GROUP_PROJECTS else 'services.html'}">{L(('Explore our projects', 'استكشف مشاريعنا')) if SHOW_GROUP_PROJECTS else L(('Explore our services', 'استكشف خدماتنا'))} {ARROW}</a>
         <a class="btn btn-ghost" href="contact.html">{L(('Talk to an engineer', 'تحدث مع مهندس'))}</a>
       </div>
     </div>
     <div class="hero-stats">
-      <div><b data-count="{TOTAL_PROJECTS}" data-suffix="+">{TOTAL_PROJECTS}+</b><span>{L(('Projects delivered', 'مشروعاً منجزاً'))}</span></div>
-      <div><b data-count="{len(SERVICES)}">{len(SERVICES)}</b><span>{L(('Trades in-house', 'تخصصاً داخلياً'))}</span></div>
+      <!--opt:groupProjects--><div><b data-count="{TOTAL_PROJECTS}" data-suffix="+">{TOTAL_PROJECTS}+</b><span>{L(('Projects delivered', 'مشروعاً منجزاً'))}</span></div><!--/opt-->
+      <div><b data-count="{len(SERVICES)}">{len(SERVICES)}</b><span>{L(('Trades under one contract', 'تخصصاً ضمن عقد واحد'))}</span></div>
       <div><b data-count="{len(SECTORS)}">{len(SECTORS)}</b><span>{L(('Sectors served', 'قطاعات نخدمها'))}</span></div>
-      <div><b data-count="{len(PARTNERS)}">{len(PARTNERS)}</b><span>{L(('Industry partners', 'شركاء في القطاع'))}</span></div>
+      <!--opt:groupProjects--><div><b data-count="{len(PARTNERS)}">{len(PARTNERS)}</b><span>{L(('Industry partners', 'شركاء في القطاع'))}</span></div><!--/opt-->
     </div>
   </div>
 </section>
@@ -410,7 +414,7 @@ def page_index(lang, a):
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Every system<br>a building needs.', 'كل نظام<br>يحتاجه المبنى.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Air conditioning, power, water, fire protection and infrastructure — every system executed in-house, so the programme answers to one team.', 'التكييف والطاقة والمياه والحماية من الحريق والبنية التحتية — كل نظام يُنفَّذ داخلياً، ليبقى البرنامج الزمني مسؤولية فريق واحد.'))}</p>
+      <p class="lead reveal" data-delay="1">{L(('Air conditioning, power, water, fire protection and infrastructure: every system under one contract, so the programme answers to one team.', 'التكييف والطاقة والمياه والحماية من الحريق والبنية التحتية: كل نظام ضمن عقد واحد، ليبقى البرنامج الزمني مسؤولية فريق واحد.'))}</p>
     </div>
     <div class="disciplines">
       <ul class="disc-list">{disc_items}</ul>
@@ -429,7 +433,7 @@ def page_index(lang, a):
   </div>
 </section><!--/opt-->
 
-<section class="section steel" style="padding-inline:0">
+<!--opt:groupProjects--><section class="section steel" style="padding-inline:0">
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('Selected projects', 'مشاريع مختارة'))}</span><h2 class="display h2">{L(('Proof, not promises.', 'إنجازات لا وعود.'))}</h2></div>
@@ -441,13 +445,13 @@ def page_index(lang, a):
   </div>
   <div class="rail">{rail}</div>
   <div class="wrap" style="margin-top:40px"><a class="btn btn-ghost" href="projects.html">{L(('View all projects', 'عرض جميع المشاريع'))} {ARROW}</a></div>
-</section>
+</section><!--/opt-->
 
 <!--opt:showSteps--><section class="section">
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('How we deliver', 'منهجية العمل'))}</span><h2 class="display h2">{L(('Turnkey,<br>end to end.', 'تسليم مفتاح،<br>من البداية للنهاية.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('One contractor from the first drawing to the last maintenance visit — so nothing falls between trades.', 'مقاول واحد من أول مخطط حتى آخر زيارة صيانة — فلا يضيع شيء بين التخصصات.'))}</p>
+      <p class="lead reveal" data-delay="1">{L(('One contractor from the first drawing to the last maintenance visit, so nothing falls between trades.', 'مقاول واحد من أول مخطط حتى آخر زيارة صيانة، فلا يضيع شيء بين التخصصات.'))}</p>
     </div>
     <div class="process">{steps_html}</div>
   </div>
@@ -469,8 +473,9 @@ def page_index(lang, a):
 """
     for key in ("showSectors", "showSteps", "showQuote", "showPartners"):
         body = re.sub(rf"<!--opt:{key}-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if H.get(key, True) else "", body, flags=re.S)
-    title = L(("Rukn Al Taqadom — MEP, Fire Protection & Infrastructure Contractor | Dubai, U.A.E.", "ركن التقدم — مقاولات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية | دبي، الإمارات"))
-    desc = L(("Dubai MEP and engineering contractor. Mechanical, electrical, plumbing, HVAC, firefighting, infrastructure and maintenance for hotels, hospitals, factories and residences across the U.A.E.",
+    body = re.sub(r"<!--opt:groupProjects-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if SHOW_GROUP_PROJECTS else "", body, flags=re.S)
+    title = L(("Rukn Al Taqadom | MEP, Fire Protection & Infrastructure Contractor | Dubai, UAE", "ركن التقدم | مقاولات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية | دبي، الإمارات"))
+    desc = L(("Dubai MEP and engineering contractor. Mechanical, electrical, plumbing, HVAC, firefighting, infrastructure and maintenance for hotels, hospitals, factories and residences across the UAE.",
               "مقاول أنظمة كهروميكانيكية وهندسة في دبي. الأعمال الميكانيكية والكهربائية والسباكة والتكييف ومكافحة الحريق والبنية التحتية والصيانة للفنادق والمستشفيات والمصانع والمساكن في أنحاء الإمارات."))
     return title, desc, body
 
@@ -496,14 +501,14 @@ def page_about(lang, a):
     <div class="statement-media reveal" data-delay="1">
       <div class="slash-mask"><img src="{a}assets/img/{img_name(P['storyImage'])}" alt="" loading="lazy" style="object-position:72% 50%"></div>
       <div class="slash-bar"></div>
-      <div class="stamp"><b>{L(('UAE', 'الإمارات'))}</b><span>{L(('Registered in Dubai', 'مسجلة في دبي'))}</span></div>
+      <div class="stamp"><b>{L(('UAE', 'الإمارات'))}</b><span>{L(('Based in Dubai', 'مقرها دبي'))}</span></div>
     </div>
   </div>
   <div class="wrap">
     <div class="timeline">
-      <div class="tl reveal"><b>{L(('Dubai', 'دبي'))}</b><span>{L(('Registered L.L.C, working across the U.A.E.', 'شركة ذ.م.م مسجلة تعمل في أنحاء الإمارات'))}</span></div>
+      <div class="tl reveal"><b>{L(('Dubai', 'دبي'))}</b><span>{L(('Based in Dubai, working across the UAE', 'مقرها دبي وتعمل في أنحاء الإمارات'))}</span></div>
       <div class="tl reveal" data-delay="1"><b>2018</b><span>{L(('Our engineering group operating since', 'مجموعتنا الهندسية تعمل منذ'))}</span></div>
-      <div class="tl reveal" data-delay="2"><b>{TOTAL_PROJECTS}+</b><span>{L(('Projects in the group record', 'مشروعاً في سجل المجموعة'))}</span></div>
+      <!--opt:groupProjects--><div class="tl reveal" data-delay="2"><b>{TOTAL_PROJECTS}+</b><span>{L(('Projects in the group record', 'مشروعاً في سجل المجموعة'))}</span></div><!--/opt-->
       <div class="tl reveal" data-delay="3"><b>{len(SERVICES)}</b><span>{L(('Trades delivered under one contract', 'تخصصاً ضمن عقد واحد'))}</span></div>
     </div>
   </div>
@@ -512,12 +517,12 @@ def page_about(lang, a):
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('What drives us', 'ما يحركنا'))}</span><h2 class="display h2">{L(('Standards we<br>build on.', 'معايير<br>نبني عليها.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('How we price, plan and hand over a project — the standards every site team works to.', 'كيف نسعّر المشروع ونخطط له ونسلّمه — المعايير التي تعمل بها كل فرقنا في المواقع.'))}</p>
+      <p class="lead reveal" data-delay="1">{L(('How we price, plan and hand over a project: the standards every site team works to.', 'كيف نسعّر المشروع ونخطط له ونسلّمه: المعايير التي تعمل بها كل فرقنا في المواقع.'))}</p>
     </div>
     <div class="values">{vals}</div>
   </div>
 </section>
-{quote_band(lang, a, 'hero-plant.webp', P)}
+<!--opt:showQuote-->{quote_band(lang, a, 'hero-plant.webp', P)}<!--/opt-->
 <section class="section light">
   <div class="wrap">
     <div class="sec-head">
@@ -531,19 +536,21 @@ def page_about(lang, a):
     <div class="sec-head"><div class="reveal"><span class="eyebrow">{L(('Offices', 'مكاتبنا'))}</span><h2 class="display h2">{L(('Find us.', 'تجدنا هنا.'))}</h2></div></div>
     <div class="offices">
       <div class="office reveal"><span class="tag">{L(('Head office', 'المقر الرئيسي'))}</span><h3>{L(CITY)}</h3><p>{addr(L)}</p><p style="margin-top:14px"><a class="ltr" href="tel:+{PHONE_RAW}">{PHONE}</a></p></div>
-      <div class="office reveal" data-delay="1"><span class="tag">{L(('Group office', 'مكتب المجموعة'))}</span><h3>{L(('Al Khobar', 'الخبر'))}</h3><p>{L(('Advanced Engineering House — Saudi Arabia', 'بيت الهندسة المتقدمة — المملكة العربية السعودية'))}</p><p style="margin-top:14px"><a href="mailto:{EMAIL_1}">{EMAIL_1}</a></p></div>
+      <div class="office reveal" data-delay="1"><span class="tag">{L(('Group office', 'مكتب المجموعة'))}</span><h3>{L(('Al Khobar', 'الخبر'))}</h3><p>{L(('Advanced Engineering House, Saudi Arabia', 'بيت الهندسة المتقدمة، المملكة العربية السعودية'))}</p><p style="margin-top:14px"><a href="mailto:{EMAIL_1}">{EMAIL_1}</a></p></div>
     </div>
   </div>
 </section>
-<section class="section light" style="padding-block:clamp(60px,8vw,110px)">
+<!--opt:groupProjects--><section class="section light" style="padding-block:clamp(60px,8vw,110px)">
   <div class="wrap"><div class="sec-head" style="margin-bottom:40px"><div><span class="eyebrow">{L(('Partners', 'الشركاء'))}</span></div></div></div>
   {partners_marquee(a)}
-</section>
+</section><!--/opt-->
 {cta(lang)}
 </main>
 """
-    return (L(("About Us — Rukn Al Taqadom Construction & Engineering", "من نحن — ركن التقدم للمقاولات والهندسة")),
-            L(("Dubai-registered MEP and engineering contractor, the Emirates arm of an engineering group operating since 2018.", "مقاول أنظمة كهروميكانيكية وهندسة مسجل في دبي، وهو ذراع مجموعة هندسية تعمل منذ 2018 في الإمارات.")), body)
+    body = re.sub(r"<!--opt:showQuote-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if P.get("showQuote", True) else "", body, flags=re.S)
+    body = re.sub(r"<!--opt:groupProjects-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if SHOW_GROUP_PROJECTS else "", body, flags=re.S)
+    return (L(("About Us | Rukn Al Taqadom Construction & Engineering", "من نحن | ركن التقدم للمقاولات والهندسة")),
+            L(("Dubai-based MEP and engineering contractor, the UAE company of an engineering group working since 2018.", "مقاول أنظمة كهروميكانيكية وهندسة مقره دبي، وهو الشركة الإماراتية لمجموعة هندسية تعمل منذ 2018.")), body)
 
 
 def page_services(lang, a):
@@ -581,11 +588,34 @@ def page_services(lang, a):
 {cta(lang)}
 </main>
 """
-    return (L(("Services — MEP, Fire Protection, Infrastructure & Maintenance | Rukn Al Taqadom", "الخدمات — الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة | ركن التقدم")),
+    return (L(("Services | MEP, Fire Protection, Infrastructure & Maintenance | Rukn Al Taqadom", "الخدمات | الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة | ركن التقدم")),
             L(("MEP works, infrastructure and utilities, firefighting and life safety, electrical and power, HVAC and ventilation, project management and maintenance.", "الأعمال الكهروميكانيكية والبنية التحتية ومكافحة الحريق وسلامة الأرواح والكهرباء والطاقة والتكييف والتهوية وإدارة المشاريع والصيانة.")), body)
 
 
+def page_experience(lang, a):
+    L = tr(lang)
+    P = PG["projects"]
+    body = f"""<main id="main">
+{page_hero(lang, a, P['heroImage'], L(('Group experience', 'خبرة المجموعة')), two_lines(L, P['heroLine1'], P['heroLine2']), L(P['heroLead']), L(('Group experience', 'خبرة المجموعة')))}
+<section class="section light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><span class="eyebrow">{L(('Sectors', 'القطاعات'))}</span><h2 class="display h2">{L(('Where our team<br>has worked.', 'حيث عمل<br>فريقنا.'))}</h2></div>
+      <p class="lead reveal" data-delay="1">{L(('Hospitals that cannot close. Factories where downtime is costly. Hotels where the finish is the product.', 'مستشفيات لا يمكن إغلاقها. مصانع يكون فيها التوقف مكلفاً. فنادق يكون فيها التشطيب هو المنتج.'))}</p>
+    </div>
+    {sectors_html(lang)}
+  </div>
+</section>
+{cta(lang)}
+</main>
+"""
+    return (L(("Group experience | Rukn Al Taqadom Construction & Engineering", "خبرة المجموعة | ركن التقدم للمقاولات والهندسة")),
+            L(("Rukn Al Taqadom's team brings experience from group projects across hospitals, hotels, factories, power stations and private homes.", "يحمل فريق ركن التقدم خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة.")), body)
+
+
 def page_projects(lang, a):
+    if not SHOW_GROUP_PROJECTS:
+        return page_experience(lang, a)
     L = tr(lang)
     btns = f'<button data-filter="all" aria-pressed="true">{L(("All projects", "جميع المشاريع"))}</button>' + "".join(
         f'<button data-filter="{k}" aria-pressed="false">{L(v)}</button>' for k, v in CATS.items())
@@ -606,7 +636,7 @@ def page_projects(lang, a):
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('Project register', 'سجل المشاريع'))}</span><h2 class="display h2">{L(('More of our work.', 'المزيد من أعمالنا.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Including Aramco’s Al-Safaniyah project, SCECO power stations and Maaden’s Arar camp — delivered by our group.', 'بما في ذلك مشروع السفانية لأرامكو ومحطات الشركة السعودية للكهرباء ومجمع معادن في عرعر — نفذتها مجموعتنا.'))}</p>
+      <p class="lead reveal" data-delay="1">{L(('Including Aramco’s Al-Safaniyah project, SCECO power stations and Maaden’s Arar camp, delivered by our group.', 'بما في ذلك مشروع السفانية لأرامكو ومحطات الشركة السعودية للكهرباء ومجمع معادن في عرعر، نفذتها مجموعتنا.'))}</p>
     </div>
     <div class="table-scroll reveal">
       <table class="ledger">
@@ -619,7 +649,7 @@ def page_projects(lang, a):
 {cta(lang)}
 </main>
 """
-    return (L(("Projects — Rukn Al Taqadom Construction & Engineering", "المشاريع — ركن التقدم للمقاولات والهندسة")),
+    return (L(("Projects | Rukn Al Taqadom Construction & Engineering", "المشاريع | ركن التقدم للمقاولات والهندسة")),
             L(("Our group's project record: Kempinski Al Othman Hotel, King Fahad Hospital, Quarter Hotel, Gulf Cryo factory, DHL warehouses and Aramco Al-Safaniyah.", "سجل مشاريع مجموعتنا: فندق كمبينسكي العثمان ومستشفى الملك فهد وفندق كوارتر ومصنع جالف كرايو ومستودعات DHL ومشروع السفانية لأرامكو.")), body)
 
 
@@ -639,7 +669,7 @@ def page_contact(lang, a):
       <div class="contact-cards">
         <a href="tel:+{PHONE_RAW}">{ic_phone}<div><small>{L(('Hotline', 'الخط الساخن'))}</small><b class="ltr">{PHONE}</b></div></a>
         <a href="mailto:{EMAIL_1}">{ic_mail}<div><small>{L(('General enquiries', 'الاستفسارات العامة'))}</small><b>{EMAIL_1}</b></div></a>
-        <a href="mailto:{EMAIL_2}">{ic_mail}<div><small>{L(('Direct — Management', 'مباشر — الإدارة'))}</small><b>{EMAIL_2}</b></div></a>
+        <a href="mailto:{EMAIL_2}">{ic_mail}<div><small>{L(('Management', 'الإدارة'))}</small><b>{EMAIL_2}</b></div></a>
         <div>{ic_pin}<div><small>{L(('Head office', 'المقر الرئيسي'))}</small><b>{addr(L)}</b>{f'<span class="nat-addr">{L(("National Address", "العنوان الوطني"))}: <bdi>{SHORT_ADDRESS}</bdi></span>' if SHORT_ADDRESS else ''}</div></div>
         <div>{ic_clock}<div><small>{L(('Working hours', 'ساعات العمل'))}</small><b>{L(HOURS)}</b></div></div>
       </div>
@@ -650,10 +680,10 @@ def page_contact(lang, a):
       </button>
     </div>
     <form class="form reveal" data-delay="1" data-endpoint="https://formsubmit.co/ajax/{EMAIL_1}" data-mailto="{EMAIL_1},{EMAIL_2}"
-      data-sending="{L(('Sending…', 'جارٍ الإرسال…'))}" data-ok="{L(('Thank you — your message has been sent. We will be in touch shortly.', 'شكراً لك — تم إرسال رسالتك وسنتواصل معك قريباً.'))}"
-      data-err="{L(('Could not send automatically — opening your email app instead.', 'تعذر الإرسال تلقائياً — سيتم فتح تطبيق البريد لديك.'))}">
+      data-sending="{L(('Sending…', 'جارٍ الإرسال…'))}" data-ok="{L(('Thank you, your message has been sent. We will be in touch shortly.', 'شكراً لك، تم إرسال رسالتك وسنتواصل معك قريباً.'))}"
+      data-err="{L(('Could not send automatically, so your email app will open instead.', 'تعذر الإرسال تلقائياً، لذا سيتم فتح تطبيق البريد لديك.'))}">
       <h2 class="display h3" style="font-size:clamp(30px,3vw,44px);font-weight:800">{L(('Request a proposal', 'اطلب عرض سعر'))}</h2>
-      <input type="hidden" name="_subject" value="New website enquiry — Rukn Al Taqadom">
+      <input type="hidden" name="_subject" value="New website enquiry: Rukn Al Taqadom">
       <input type="hidden" name="_cc" value="{EMAIL_2}">
       <input type="hidden" name="_template" value="table">
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -670,7 +700,7 @@ def page_contact(lang, a):
 </section>
 </main>
 """
-    return (L(("Contact — Rukn Al Taqadom Construction & Engineering, Dubai", "تواصل معنا — ركن التقدم للمقاولات والهندسة، دبي")),
+    return (L(("Contact | Rukn Al Taqadom Construction & Engineering, Dubai", "تواصل معنا | ركن التقدم للمقاولات والهندسة، دبي")),
             L(("Contact Rukn Al Taqadom in Dubai for MEP, fire protection, infrastructure and maintenance enquiries.", "تواصل مع ركن التقدم في دبي لاستفسارات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة.")), body)
 
 
@@ -686,7 +716,8 @@ PAGES = {
 def build():
     if DIST.exists():
         shutil.rmtree(DIST)
-    shutil.copytree(SRC / "assets", DIST / "assets")
+    # project photos (p-*) and partner logos are not published while group projects are hidden
+    shutil.copytree(SRC / "assets", DIST / "assets", ignore=None if SHOW_GROUP_PROJECTS else shutil.ignore_patterns("p-*", "partners"))
     if (SRC / "admin").exists():
         shutil.copytree(SRC / "admin", DIST / "admin")
     make_thumbs()
