@@ -1,213 +1,160 @@
 [
   {
-    "id": "mep",
-    "image": "mep-pipes.webp",
-    "focus": "50% 50%",
+    "id": "fitout",
+    "image": "p-kempinski.webp",
+    "focus": "50% 45%",
     "title": {
-      "en": "MEP Works",
-      "ar": "الأعمال الكهروميكانيكية"
+      "en": "Fit-Out & Decoration",
+      "ar": "تصميم وتنفيذ الديكور"
     },
     "tags": {
-      "en": "Mechanical · Electrical · Plumbing",
-      "ar": "الميكانيكا · الكهرباء · السباكة"
+      "en": "Design · Joinery · Turnkey",
+      "ar": "التصميم · النجارة · تسليم مفتاح"
     },
     "summary": {
-      "en": "Full mechanical, electrical and plumbing installation: the group's founding discipline.",
-      "ar": "تنفيذ متكامل للأنظمة الميكانيكية والكهربائية والسباكة: التخصص الذي قامت عليه المجموعة."
+      "en": "Interior fit-out from design through to handover — offices, retail, hospitality and homes.",
+      "ar": "تنفيذ الديكور الداخلي من التصميم حتى التسليم — مكاتب ومتاجر ومنشآت ضيافة ومساكن."
     },
     "paragraphs": [
       {
-        "en": "MEP is where our group began. We design, supply and install air conditioning, ventilation, power, lighting, water supply and drainage for buildings of every scale.",
-        "ar": "بدأت مجموعتنا من الأنظمة الكهروميكانيكية. نصمم ونورد ونركّب أنظمة التكييف والتهوية والطاقة والإنارة وإمداد المياه والصرف لمبانٍ بمختلف أحجامها."
+        "en": "We design and implement interiors: partitions and ceilings, joinery, flooring, glazing and the finishes that make a space usable and presentable.",
+        "ar": "نصمم وننفذ الديكورات الداخلية: القواطع والأسقف والنجارة والأرضيات والزجاج والتشطيبات التي تجعل المكان جاهزاً للاستخدام ولائقاً."
       },
       {
-        "en": "Because one team carries the work from approved drawings through to handover, clashes are resolved on the drawing board instead of on site.",
-        "ar": "ولأن فريقاً واحداً يتابع العمل من المخططات المعتمدة حتى التسليم، تُحل التعارضات على لوحة التصميم بدلاً من الموقع."
+        "en": "Because the same team carries the electromechanical works, services and finishes are sequenced together instead of fighting each other on site.",
+        "ar": "ولأن الفريق نفسه ينفذ الأعمال الكهروميكانيكية، يتم تنسيق الخدمات والتشطيبات معاً بدلاً من تعارضها في الموقع."
       }
     ],
     "points": [
       {
-        "en": "HVAC, chillers & VRF systems",
-        "ar": "التكييف والمبردات وأنظمة VRF"
+        "en": "Decoration design & implementation",
+        "ar": "تصميم وتنفيذ الديكور"
       },
       {
-        "en": "Electrical distribution & panels",
-        "ar": "التوزيع الكهربائي واللوحات"
+        "en": "Partitions & ceilings",
+        "ar": "القواطع والأسقف"
       },
       {
-        "en": "Lighting & small power",
-        "ar": "الإنارة والطاقة الصغيرة"
+        "en": "Joinery & fitted furniture",
+        "ar": "النجارة والأثاث الثابت"
       },
       {
-        "en": "Water supply, drainage & pumps",
-        "ar": "إمداد المياه والصرف والمضخات"
+        "en": "Flooring & wall finishes",
+        "ar": "الأرضيات وتشطيبات الجدران"
       },
       {
-        "en": "Ductwork & ventilation",
-        "ar": "مجاري الهواء والتهوية"
+        "en": "Turnkey delivery",
+        "ar": "التسليم الشامل"
       },
       {
-        "en": "Testing & handover",
-        "ar": "الاختبار والتسليم"
+        "en": "Snagging & handover",
+        "ar": "معالجة الملاحظات والتسليم"
       }
     ]
   },
   {
-    "id": "infrastructure",
-    "image": "pipework.webp",
+    "id": "finishes",
+    "image": "p-dughayther.webp",
     "focus": "50% 50%",
     "title": {
-      "en": "Infrastructure & Utilities",
-      "ar": "البنية التحتية والمرافق"
+      "en": "Finishing Works",
+      "ar": "أعمال التشطيبات"
     },
     "tags": {
-      "en": "Networks · Piping · Site services",
-      "ar": "الشبكات · الأنابيب · خدمات الموقع"
+      "en": "Tiling · Painting · Plaster",
+      "ar": "التبليط · الدهانات · البلاستر"
     },
     "summary": {
-      "en": "Below-ground networks that connect a development to power, water and drainage.",
-      "ar": "شبكات تحت الأرض تربط المشروع بالكهرباء والمياه والصرف."
+      "en": "Tiling, painting, plaster, wallpaper and wood flooring — the trades that decide how a project looks.",
+      "ar": "التبليط والدهانات والبلاستر وورق الجدران والأرضيات الخشبية — التخصصات التي تحدد مظهر المشروع."
     },
     "paragraphs": [
       {
-        "en": "We install the utility backbone of a site: HDPE and ductile piping, drainage and sewer lines, pump stations, cable routes, manholes and chambers.",
-        "ar": "ننفذ العمود الفقري للمرافق في الموقع: أنابيب HDPE والحديد المطيل، وخطوط الصرف والمجاري، ومحطات الضخ، ومسارات الكابلات، وغرف التفتيش."
+        "en": "Floor and wall tiling, painting, plaster works, wallpaper and wood flooring, delivered by in-house crews to a consistent standard.",
+        "ar": "تبليط الأرضيات والجدران والدهانات وأعمال البلاستر وورق الجدران والأرضيات الخشبية، تنفذها فرق داخلية بمستوى ثابت."
       },
       {
-        "en": "Infrastructure is unforgiving: it is buried, inspected and expensive to revisit. We build it to survive the life of the development.",
-        "ar": "البنية التحتية لا تحتمل الخطأ: فهي مدفونة وخاضعة للفحص وتكلفة إعادتها عالية. ننفذها لتدوم طوال عمر المشروع."
+        "en": "Finishes are what the client sees and touches every day, so they are inspected to the same standard as the work hidden behind them.",
+        "ar": "التشطيبات هي ما يراه العميل ويلمسه يومياً، لذا تخضع للفحص بالمستوى نفسه المطبق على الأعمال المخفية خلفها."
       }
     ],
     "points": [
       {
-        "en": "HDPE & ductile iron piping",
-        "ar": "أنابيب HDPE والحديد المطيل"
+        "en": "Floor & wall tiling",
+        "ar": "تبليط الأرضيات والجدران"
       },
       {
-        "en": "Storm & foul drainage",
-        "ar": "صرف الأمطار والصرف الصحي"
+        "en": "Painting works",
+        "ar": "أعمال الصباغة والدهانات"
       },
       {
-        "en": "Pump stations & tanks",
-        "ar": "محطات الضخ والخزانات"
+        "en": "Plaster works",
+        "ar": "أعمال البلاستر"
       },
       {
-        "en": "Cable trenching & ducting",
-        "ar": "خنادق الكابلات والمواسير"
+        "en": "Wallpaper fixing",
+        "ar": "تركيب ورق الجدران"
       },
       {
-        "en": "Manholes & chambers",
-        "ar": "غرف التفتيش والمناهل"
+        "en": "Wood flooring",
+        "ar": "الأرضيات الخشبية"
       },
       {
-        "en": "Road reinstatement",
-        "ar": "إعادة تأهيل الطرق"
+        "en": "Surface preparation",
+        "ar": "تحضير الأسطح"
       }
     ]
   },
   {
-    "id": "fire",
-    "image": "fire-room.webp",
+    "id": "carpentry",
+    "image": "mep-ceiling.webp",
     "focus": "50% 50%",
     "title": {
-      "en": "Firefighting & Life Safety",
-      "ar": "مكافحة الحريق وسلامة الأرواح"
+      "en": "Carpentry & Steel Works",
+      "ar": "النجارة والحدادة المسلحة"
     },
     "tags": {
-      "en": "Sprinklers · FM-200 · Alarm",
-      "ar": "الرشاشات · FM-200 · الإنذار"
+      "en": "Reinforced carpentry · Steel",
+      "ar": "النجارة المسلحة · الحدادة"
     },
     "summary": {
-      "en": "Civil-defence-compliant fire protection, from sprinklers to clean-agent suppression.",
-      "ar": "حماية من الحريق مطابقة لاشتراطات الدفاع المدني، من الرشاشات إلى أنظمة الإطفاء النظيفة."
+      "en": "Reinforced carpentry and steel works contracting within buildings.",
+      "ar": "مقاولات أعمال النجارة والحدادة المسلحة في المباني."
     },
     "paragraphs": [
       {
-        "en": "We install sprinkler networks, hose reels, fire pumps, detection and alarm systems, and clean-agent suppression for generator rooms, data rooms and kitchens.",
-        "ar": "ننفذ شبكات الرشاشات وبكرات الخراطيم ومضخات الحريق وأنظمة الكشف والإنذار وأنظمة الإطفاء النظيفة لغرف المولدات وغرف البيانات والمطابخ."
+        "en": "We carry out reinforced carpentry and steel works inside buildings — formwork, fixed timber elements and fabricated steel sections.",
+        "ar": "ننفذ أعمال النجارة والحدادة المسلحة داخل المباني — الطوبار والعناصر الخشبية الثابتة والمقاطع المعدنية المصنعة."
       },
       {
-        "en": "Every system is installed for inspection and approval, with testing documented for the authorities.",
-        "ar": "يُنفَّذ كل نظام ليجتاز الفحص والاعتماد، مع توثيق الاختبارات للجهات المختصة."
+        "en": "The work is measured, fabricated and installed by the same crews that finish the space around it.",
+        "ar": "تُقاس الأعمال وتُصنع وتُركب بواسطة الفرق نفسها التي تنفذ تشطيب المكان المحيط بها."
       }
     ],
     "points": [
       {
-        "en": "Sprinkler & hose-reel networks",
-        "ar": "شبكات الرشاشات وبكرات الخراطيم"
+        "en": "Reinforced carpentry in buildings",
+        "ar": "النجارة المسلحة في المباني"
       },
       {
-        "en": "Fire pumps & tanks",
-        "ar": "مضخات الحريق والخزانات"
+        "en": "Steel works contracting",
+        "ar": "مقاولات أعمال الحدادة"
       },
       {
-        "en": "FM-200 & clean agent systems",
-        "ar": "أنظمة FM-200 والإطفاء النظيف"
+        "en": "Formwork & fixed timber",
+        "ar": "الطوبار والأخشاب الثابتة"
       },
       {
-        "en": "Detection & alarm panels",
-        "ar": "لوحات الكشف والإنذار"
+        "en": "Fabrication & installation",
+        "ar": "التصنيع والتركيب"
       },
       {
-        "en": "Kitchen suppression",
-        "ar": "أنظمة إطفاء المطابخ"
+        "en": "Site measurement",
+        "ar": "القياس في الموقع"
       },
       {
-        "en": "Authority inspection support",
-        "ar": "دعم الفحص لدى الجهات المختصة"
-      }
-    ]
-  },
-  {
-    "id": "electrical",
-    "image": "electrical.webp",
-    "focus": "40% 35%",
-    "title": {
-      "en": "Electrical & Power",
-      "ar": "الكهرباء والطاقة"
-    },
-    "tags": {
-      "en": "LV · Panels · Generators",
-      "ar": "الجهد المنخفض · اللوحات · المولدات"
-    },
-    "summary": {
-      "en": "Power distribution, panels, lighting and standby generation, tested and documented.",
-      "ar": "توزيع الطاقة واللوحات والإنارة والمولدات الاحتياطية، مع الاختبار والتوثيق."
-    },
-    "paragraphs": [
-      {
-        "en": "From the incoming supply to the last socket: main and sub distribution boards, cabling and containment, lighting, earthing and standby generators.",
-        "ar": "من نقطة التغذية الرئيسية حتى آخر مقبس: اللوحات الرئيسية والفرعية، والكابلات ومساراتها، والإنارة، والتأريض، والمولدات الاحتياطية."
-      },
-      {
-        "en": "Our electrical teams work to approved drawings and hand over with full test results and as-built documentation.",
-        "ar": "تعمل فرقنا الكهربائية وفق مخططات معتمدة، وتسلّم الأعمال مع نتائج الاختبارات الكاملة ومخططات ما بعد التنفيذ."
-      }
-    ],
-    "points": [
-      {
-        "en": "Main & sub distribution boards",
-        "ar": "اللوحات الرئيسية والفرعية"
-      },
-      {
-        "en": "Cabling, trunking & conduits",
-        "ar": "الكابلات والمجاري والمواسير"
-      },
-      {
-        "en": "Internal & external lighting",
-        "ar": "الإنارة الداخلية والخارجية"
-      },
-      {
-        "en": "Earthing & lightning protection",
-        "ar": "التأريض والحماية من الصواعق"
-      },
-      {
-        "en": "Standby generators & changeover",
-        "ar": "المولدات الاحتياطية ولوحات التحويل"
-      },
-      {
-        "en": "Testing & documentation",
-        "ar": "الاختبار والتوثيق"
+        "en": "Finishing & protection",
+        "ar": "التشطيب والحماية"
       }
     ]
   },
@@ -220,100 +167,206 @@
       "ar": "التكييف والتهوية"
     },
     "tags": {
-      "en": "Chillers · VRF · Ductwork",
-      "ar": "المبردات · VRF · مجاري الهواء"
+      "en": "AC · Ventilation · Air filtration",
+      "ar": "التكييف · التهوية · تنقية الهواء"
     },
     "summary": {
-      "en": "Air conditioning built for Gulf heat: chilled water, VRF, package units and ventilation.",
-      "ar": "تكييف مصمم لحرارة الخليج: المياه المبردة وأنظمة VRF والوحدات المجمعة والتهوية."
+      "en": "Installation and maintenance of air-conditioning, ventilation and air filtration systems.",
+      "ar": "تركيب وصيانة أنظمة التكييف والتهوية وتنقية الهواء."
     },
     "paragraphs": [
       {
-        "en": "In this climate, cooling is not comfort: it is the condition for a building to operate at all. We install chilled-water plants, VRF systems, package units, air handling units and full ventilation networks.",
-        "ar": "في هذا المناخ لا يُعد التبريد رفاهية، بل شرطاً لتشغيل المبنى أصلاً. ننفذ محطات المياه المبردة وأنظمة VRF والوحدات المجمعة ووحدات مناولة الهواء وشبكات التهوية الكاملة."
+        "en": "We install and maintain air-conditioning, ventilation and air filtration systems — ductwork, grilles, diffusers, indoor and outdoor units.",
+        "ar": "نركّب ونصون أنظمة التكييف والتهوية وتنقية الهواء — مجاري الهواء والفتحات والناشرات والوحدات الداخلية والخارجية."
       },
       {
-        "en": "Systems are balanced and tested so performance on day one matches the design intent, and stays there.",
-        "ar": "تُوزَّن الأنظمة وتُختبر بحيث يطابق أداؤها من اليوم الأول ما صُممت لأجله، ويستمر كذلك."
+        "en": "In this climate cooling is not comfort, it is the condition for a space to be used at all — so systems are balanced and commissioned, not just installed.",
+        "ar": "في هذا المناخ لا يُعد التبريد رفاهية بل شرطاً لاستخدام المكان أصلاً — لذا تُوزَن الأنظمة وتُشغَّل، لا أن تُركَّب فحسب."
       }
     ],
     "points": [
       {
-        "en": "Chilled water plants & pumps",
-        "ar": "محطات المياه المبردة والمضخات"
+        "en": "Air-conditioning installation",
+        "ar": "تركيب أنظمة التكييف"
       },
       {
-        "en": "VRF & split systems",
-        "ar": "أنظمة VRF والوحدات المنفصلة"
+        "en": "Ventilation systems",
+        "ar": "أنظمة التهوية"
       },
       {
-        "en": "Package & concealed units",
-        "ar": "الوحدات المجمعة والمخفية"
-      },
-      {
-        "en": "Air handling & fresh air",
-        "ar": "مناولة الهواء والهواء النقي"
+        "en": "Air filtration systems",
+        "ar": "أنظمة تنقية الهواء"
       },
       {
         "en": "Ductwork, grilles & diffusers",
         "ar": "مجاري الهواء والفتحات والناشرات"
       },
       {
-        "en": "Air & water balancing",
-        "ar": "موازنة الهواء والمياه"
+        "en": "Preventive maintenance",
+        "ar": "الصيانة الوقائية"
+      },
+      {
+        "en": "Testing & balancing",
+        "ar": "الاختبار والموازنة"
       }
     ]
   },
   {
-    "id": "management",
-    "image": "hero-plant.webp",
-    "focus": "55% 55%",
+    "id": "electromechanical",
+    "image": "mep-pipes.webp",
+    "focus": "50% 50%",
     "title": {
-      "en": "Project Management",
-      "ar": "إدارة المشاريع"
+      "en": "Electromechanical Works",
+      "ar": "الأعمال الكهروميكانيكية"
     },
     "tags": {
-      "en": "Programme · Cost · Quality",
-      "ar": "البرنامج · التكلفة · الجودة"
+      "en": "Equipment · Install · Maintain",
+      "ar": "المعدات · التركيب · الصيانة"
     },
     "summary": {
-      "en": "Engineers who plan, cost and control the work, not just execute it.",
-      "ar": "مهندسون يخططون ويقدّرون ويضبطون العمل، لا ينفذونه فحسب."
+      "en": "Installation and maintenance of electromechanical equipment in buildings and facilities.",
+      "ar": "تركيب وصيانة المعدات الكهروميكانيكية في المباني والمنشآت."
     },
     "paragraphs": [
       {
-        "en": "Each project is run by engineers who own the programme, the budget and the quality file: method statements, shop drawings, procurement, inspection requests and progress reporting.",
-        "ar": "يدير كل مشروع مهندسون يتحملون مسؤولية البرنامج الزمني والميزانية وملف الجودة: طرق التنفيذ والمخططات التنفيذية والمشتريات وطلبات الفحص وتقارير التقدم."
+        "en": "We install and maintain electromechanical equipment — pumps, motors, control panels and the plant that keeps a building running.",
+        "ar": "نركّب ونصون المعدات الكهروميكانيكية — المضخات والمحركات ولوحات التحكم والتجهيزات التي تُبقي المبنى يعمل."
       },
       {
-        "en": "We analyse every line of the specification before pricing it, so the number we give you is the number the project is built to.",
-        "ar": "نحلل كل بند في المواصفات قبل تسعيره، ليكون الرقم الذي نقدمه هو الرقم الذي يُنفَّذ به المشروع."
+        "en": "Equipment is installed to the manufacturer's requirements and handed over with the documentation needed to maintain it.",
+        "ar": "تُركَّب المعدات وفق متطلبات الشركة المصنعة وتُسلَّم مع المستندات اللازمة لصيانتها."
       }
     ],
     "points": [
       {
-        "en": "Estimation & value engineering",
-        "ar": "التقدير وهندسة القيمة"
+        "en": "Equipment installation",
+        "ar": "تركيب المعدات"
       },
       {
-        "en": "Programme & resource planning",
-        "ar": "تخطيط البرنامج والموارد"
+        "en": "Pumps & motors",
+        "ar": "المضخات والمحركات"
       },
       {
-        "en": "Shop drawings & approvals",
-        "ar": "المخططات التنفيذية والاعتمادات"
+        "en": "Control panels",
+        "ar": "لوحات التحكم"
       },
       {
-        "en": "Procurement & logistics",
-        "ar": "المشتريات والإمداد"
+        "en": "Commissioning",
+        "ar": "التشغيل والاختبار"
       },
       {
-        "en": "QA/QC & HSE on site",
-        "ar": "ضبط الجودة والسلامة في الموقع"
+        "en": "Scheduled maintenance",
+        "ar": "الصيانة المجدولة"
       },
       {
-        "en": "Progress reporting",
-        "ar": "تقارير التقدم"
+        "en": "Breakdown support",
+        "ar": "دعم الأعطال"
+      }
+    ]
+  },
+  {
+    "id": "electrical",
+    "image": "electrical.webp",
+    "focus": "40% 35%",
+    "title": {
+      "en": "Electrical Fittings & Fixtures",
+      "ar": "التمديدات والتركيبات الكهربائية"
+    },
+    "tags": {
+      "en": "Fittings · Fixtures · Maintenance",
+      "ar": "التمديدات · التركيبات · الصيانة"
+    },
+    "summary": {
+      "en": "Repair and maintenance of electrical fittings and fixtures, lighting and small power.",
+      "ar": "إصلاح وصيانة التمديدات والتركيبات الكهربائية والإنارة والطاقة الصغيرة."
+    },
+    "paragraphs": [
+      {
+        "en": "We install, repair and maintain electrical fittings and fixtures — lighting, sockets, switches, containment and distribution within the building.",
+        "ar": "نركّب ونصلح ونصون التمديدات والتركيبات الكهربائية — الإنارة والمقابس والمفاتيح ومسارات الكابلات والتوزيع داخل المبنى."
+      },
+      {
+        "en": "Work is carried out to approved drawings and handed over tested, so faults are found before the client finds them.",
+        "ar": "تُنفَّذ الأعمال وفق مخططات معتمدة وتُسلَّم مختبَرة، لتُكتشف الأعطال قبل أن يكتشفها العميل."
+      }
+    ],
+    "points": [
+      {
+        "en": "Lighting & small power",
+        "ar": "الإنارة والطاقة الصغيرة"
+      },
+      {
+        "en": "Sockets & switches",
+        "ar": "المقابس والمفاتيح"
+      },
+      {
+        "en": "Containment & wiring",
+        "ar": "مسارات الكابلات والأسلاك"
+      },
+      {
+        "en": "Fault finding & repair",
+        "ar": "كشف الأعطال وإصلاحها"
+      },
+      {
+        "en": "Fixture replacement",
+        "ar": "استبدال التركيبات"
+      },
+      {
+        "en": "Testing",
+        "ar": "الاختبار"
+      }
+    ]
+  },
+  {
+    "id": "servicelines",
+    "image": "pipework.webp",
+    "focus": "50% 50%",
+    "title": {
+      "en": "Service Line Trenching",
+      "ar": "حفر قنوات التمديدات الخدمية"
+    },
+    "tags": {
+      "en": "Coring · Ditching · Routes",
+      "ar": "التثقيب · الحفر · المسارات"
+    },
+    "summary": {
+      "en": "Coring and ditching contracting for service lines and utility routes.",
+      "ar": "مقاولات التثقيب وحفر القنوات لخطوط الخدمات ومسارات المرافق."
+    },
+    "paragraphs": [
+      {
+        "en": "We cut, core and trench the routes that services run through — then make good, so the finish does not show where the work was done.",
+        "ar": "نقوم بالقص والتثقيب وحفر القنوات التي تمر بها الخدمات، ثم نعيد الترميم بحيث لا يظهر أثر العمل في التشطيب النهائي."
+      },
+      {
+        "en": "Doing this with the same team that installs the services avoids the usual argument about who damaged what.",
+        "ar": "تنفيذ ذلك بالفريق نفسه الذي يركّب الخدمات يجنّب الخلاف المعتاد حول المسؤولية عن الأضرار."
+      }
+    ],
+    "points": [
+      {
+        "en": "Service line coring",
+        "ar": "تثقيب خطوط الخدمات"
+      },
+      {
+        "en": "Ditching & trenching",
+        "ar": "حفر القنوات والخنادق"
+      },
+      {
+        "en": "Route marking",
+        "ar": "تحديد المسارات"
+      },
+      {
+        "en": "Core drilling",
+        "ar": "الحفر الأسطواني"
+      },
+      {
+        "en": "Backfill & making good",
+        "ar": "الردم وإعادة الترميم"
+      },
+      {
+        "en": "Coordination with services",
+        "ar": "التنسيق مع الخدمات"
       }
     ]
   },
@@ -322,25 +375,25 @@
     "image": "maintenance.webp",
     "focus": "50% 50%",
     "title": {
-      "en": "Maintenance & Facilities",
-      "ar": "الصيانة وإدارة المرافق"
+      "en": "Building Maintenance",
+      "ar": "صيانة المباني"
     },
     "tags": {
-      "en": "Planned · Reactive · Contracts",
-      "ar": "وقائية · طارئة · عقود"
+      "en": "Planned · Reactive · Cleaning",
+      "ar": "وقائية · طارئة · نظافة"
     },
     "summary": {
-      "en": "Planned and reactive maintenance that protects the asset after handover.",
-      "ar": "صيانة وقائية وطارئة تحمي الأصل بعد التسليم."
+      "en": "Planned and reactive building maintenance, including building and home cleaning services.",
+      "ar": "صيانة وقائية وطارئة للمباني، وتشمل خدمات تنظيف المباني والمساكن."
     },
     "paragraphs": [
       {
-        "en": "We maintain what we build and what others built: annual contracts covering HVAC, electrical, plumbing and fire systems, with planned visits and a reactive call-out service.",
-        "ar": "نصون ما نبنيه وما بناه غيرنا: عقود سنوية تشمل التكييف والكهرباء والسباكة وأنظمة الحريق، مع زيارات مجدولة وخدمة استجابة للأعطال الطارئة."
+        "en": "We maintain what we build and what others built: scheduled visits, reactive call-outs and the small repairs that keep a property presentable.",
+        "ar": "نصون ما نبنيه وما بناه غيرنا: زيارات مجدولة واستجابة للأعطال الطارئة والإصلاحات الصغيرة التي تحافظ على مظهر العقار."
       },
       {
-        "en": "Operating buildings cannot stop for repairs, so our teams work around occupancy and report on what was done.",
-        "ar": "لا تستطيع المباني التشغيلية التوقف للإصلاح، لذا تعمل فرقنا وفق جدول الإشغال وتوثق ما تم تنفيذه."
+        "en": "Building and home cleaning services are available alongside maintenance contracts.",
+        "ar": "تتوفر خدمات تنظيف المباني والمساكن إلى جانب عقود الصيانة."
       }
     ],
     "points": [
@@ -349,24 +402,24 @@
         "ar": "عقود الصيانة السنوية"
       },
       {
-        "en": "Planned preventative visits",
+        "en": "Planned preventive visits",
         "ar": "زيارات الصيانة الوقائية"
       },
       {
         "en": "Reactive call-outs",
-        "ar": "الاستجابة للأعطال الطارئة"
+        "ar": "الاستجابة للأعطال"
       },
       {
-        "en": "System upgrades & replacement",
-        "ar": "تحديث واستبدال الأنظمة"
+        "en": "Repairs & making good",
+        "ar": "الإصلاحات والترميم"
       },
       {
-        "en": "Performance testing",
-        "ar": "اختبار الأداء"
+        "en": "Building cleaning services",
+        "ar": "خدمات تنظيف المباني"
       },
       {
-        "en": "Facilities support",
-        "ar": "دعم إدارة المرافق"
+        "en": "Home cleaning services",
+        "ar": "خدمات تنظيف المساكن"
       }
     ]
   }

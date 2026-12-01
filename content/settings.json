@@ -1,15 +1,15 @@
 {
   "company": {
-    "en": "Rukn Al Taqadom Construction & Engineering L.L.C",
-    "ar": "ركن التقدم للمقاولات والهندسة ذ.م.م"
+    "en": "Rukn Al Taqadum Contracting L.L.C",
+    "ar": "ركن التقدم للمقاولات ش.ذ.م.م"
   },
   "city": {
     "en": "Dubai",
     "ar": "دبي"
   },
   "address": {
-    "en": "Dubai\nUnited Arab Emirates",
-    "ar": "دبي\nالإمارات العربية المتحدة"
+    "en": "Office 504-600, Alliance Insurance Building\nAl Murraqabat, Dubai\nUnited Arab Emirates",
+    "ar": "مكتب رقم 504-600، ملك الاليانس للتأمين\nالمرقبات، دبي\nالإمارات العربية المتحدة"
   },
   "shortAddress": "",
   "phone": "+966 59 006 8070",
@@ -23,6 +23,6 @@
   "linkedin": "https://www.linkedin.com/company/ruknaltaqadom/",
   "instagram": "https://www.instagram.com/ruknaltaqadom/",
   "facebook": "",
-  "founded": "",
+  "founded": "2022",
   "groupProjects": false
 }

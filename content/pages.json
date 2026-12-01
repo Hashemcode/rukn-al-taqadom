@@ -2,8 +2,8 @@
   "home": {
     "heroImage": "hero-plant.webp",
     "heroEyebrow": {
-      "en": "MEP · Fire Protection · Infrastructure · Dubai, UAE",
-      "ar": "أنظمة كهروميكانيكية · حماية من الحريق · بنية تحتية · دبي، الإمارات"
+      "en": "Fit-Out · Finishes · Electromechanical — Dubai, U.A.E.",
+      "ar": "ديكور · تشطيبات · أعمال كهروميكانيكية — دبي، الإمارات"
     },
     "heroLine1": {
       "en": "We build",
@@ -18,8 +18,8 @@
       "ar": "تستحقه دبي"
     },
     "heroLead": {
-      "en": "Rukn Al Taqadom delivers mechanical, electrical, fire-protection and infrastructure works across the UAE: one contractor from first drawing to final handover, with a team that brings group experience from hospitals, hotels, factories and homes.",
-      "ar": "تنفذ ركن التقدم الأعمال الميكانيكية والكهربائية وأنظمة الحماية من الحريق والبنية التحتية في أنحاء الإمارات: مقاول واحد من أول مخطط حتى التسليم النهائي، بفريق يحمل خبرة المجموعة في المستشفيات والفنادق والمصانع والمنازل."
+      "en": "Rukn Al Taqadum delivers interior fit-out, finishing works and electromechanical installation across Dubai — decoration, tiling, painting, carpentry, air-conditioning and building maintenance, under one licence and one team.",
+      "ar": "تنفذ ركن التقدم أعمال الديكور الداخلي والتشطيبات والتركيبات الكهروميكانيكية في أنحاء دبي — الديكور والتبليط والدهانات والنجارة والتكييف وصيانة المباني، برخصة واحدة وفريق واحد."
     },
     "aboutTitle": {
       "en": "One contractor.",
@@ -31,12 +31,12 @@
     },
     "aboutText": [
       {
-        "en": "Rukn Al Taqadom Construction & Engineering is a Dubai-based contractor working across the United Arab Emirates, delivering mechanical, electrical, plumbing, fire-protection and infrastructure works under a single contract.",
-        "ar": "ركن التقدم للمقاولات والهندسة شركة مقاولات مقرها دبي تعمل في أنحاء الإمارات العربية المتحدة، وتنفذ الأعمال الميكانيكية والكهربائية والسباكة وأنظمة الحماية من الحريق والبنية التحتية ضمن عقد واحد."
+        "en": "Rukn Al Taqadum Contracting L.L.C is a Dubai contractor licensed for interior fit-out and decoration, finishing works, electromechanical installation and building maintenance.",
+        "ar": "ركن التقدم للمقاولات ش.ذ.م.م شركة مقاولات في دبي مرخصة لأعمال الديكور الداخلي والتشطيبات والتركيبات الكهروميكانيكية وصيانة المباني."
       },
       {
-        "en": "We are the UAE company of the engineering group behind Advanced Engineering House, which has been working since 2018. Our team brings experience from group projects across hospitals, hotels, factories, power stations and private homes.",
-        "ar": "نحن الشركة الإماراتية للمجموعة الهندسية التي تقف خلف بيت الهندسة المتقدمة، والتي تعمل منذ عام 2018. ويحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة."
+        "en": "Established in Dubai in 2022, the company works across the Emirates and shares engineering teams and suppliers with Advanced Engineering House, the group's Saudi contractor operating since 2018.",
+        "ar": "تأسست الشركة في دبي عام 2022 وتعمل في أنحاء الإمارات، وتتشارك الفرق الهندسية والموردين مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية العاملة منذ 2018."
       },
       {
         "en": "Every client arrives with different constraints: a programme, a budget, an operating building that cannot stop. Our job is to absorb those constraints and still hand over on time.",
@@ -71,8 +71,8 @@
           "ar": "التنفيذ"
         },
         "text": {
-          "en": "Systems are installed and sequenced by one team, with quality and safety checked on site.",
-          "ar": "تُركَّب الأنظمة ويُنظَّم تسلسلها بفريق واحد، مع مراقبة الجودة والسلامة في الموقع."
+          "en": "Finishes and services are sequenced by one team, with quality and safety checked on site.",
+          "ar": "يُنظَّم تسلسل التشطيبات والخدمات بفريق واحد، مع مراقبة الجودة والسلامة في الموقع."
         }
       },
       {
@@ -110,8 +110,8 @@
       "ar": "التقدم."
     },
     "heroLead": {
-      "en": "A Dubai contractor for mechanical, electrical, fire-protection and infrastructure systems, delivered by one accountable team with group experience behind it.",
-      "ar": "مقاول في دبي للأنظمة الميكانيكية والكهربائية والحماية من الحريق والبنية التحتية، ينفذها فريق واحد مسؤول تدعمه خبرة المجموعة."
+      "en": "A Dubai contractor licensed for fit-out, finishing works, electromechanical installation and maintenance — delivered by one accountable team.",
+      "ar": "مقاول في دبي مرخّص لأعمال الديكور والتشطيبات والتركيبات الكهروميكانيكية والصيانة — ينفذها فريق واحد مسؤول."
     },
     "storyTitle": {
       "en": "Based in Dubai.",
@@ -123,12 +123,12 @@
     },
     "storyText": [
       {
-        "en": "Rukn Al Taqadom Construction & Engineering L.L.C is based in Dubai and works across the United Arab Emirates as a contractor for MEP, fire protection, infrastructure and maintenance.",
-        "ar": "ركن التقدم للمقاولات والهندسة ذ.م.م شركة مقرها دبي وتعمل في أنحاء الإمارات العربية المتحدة كمقاول للأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة."
+        "en": "Rukn Al Taqadum Contracting L.L.C is licensed by Dubai's Department of Economy and Tourism (licence 1013459) and works across the United Arab Emirates.",
+        "ar": "ركن التقدم للمقاولات ش.ذ.م.م مرخّصة من دائرة الاقتصاد والسياحة في دبي (رخصة رقم 1013459) وتعمل في أنحاء الإمارات العربية المتحدة."
       },
       {
-        "en": "Rukn Al Taqadom is the UAE company of the engineering group behind Advanced Engineering House, the Saudi engineering contractor working since 2018.",
-        "ar": "ركن التقدم هي الشركة الإماراتية للمجموعة الهندسية التي تقف خلف بيت الهندسة المتقدمة، شركة المقاولات الهندسية السعودية التي تعمل منذ عام 2018."
+        "en": "The company shares engineering teams, suppliers and a project record with Advanced Engineering House, the group's Saudi contractor established in 2018.",
+        "ar": "تتشارك الشركة الفرق الهندسية والموردين وسجل المشاريع مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية التي تأسست عام 2018."
       },
       {
         "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations, fuel stations, gyms and private homes: work where the mechanical, electrical and fire systems matter as much as the walls around them.",
@@ -193,8 +193,8 @@
       "ar": "بعقد واحد."
     },
     "heroLead": {
-      "en": "MEP, fire protection, infrastructure and maintenance, executed by one contractor so nothing falls between trades.",
-      "ar": "الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة، ينفذها مقاول واحد فلا يضيع شيء بين التخصصات."
+      "en": "Fit-out and decoration, finishing works, carpentry and steel, air-conditioning, electromechanical installation, electrical fittings and building maintenance.",
+      "ar": "الديكور والتشطيبات وأعمال النجارة والحدادة والتكييف والتركيبات الكهروميكانيكية والتمديدات الكهربائية وصيانة المباني."
     }
   },
   "projects": {
@@ -237,8 +237,8 @@
       "ar": "يبدأ هنا."
     },
     "tagline": {
-      "en": "MEP, fire protection and infrastructure contracting across the United Arab Emirates, from the UAE company of an engineering group working since 2018.",
-      "ar": "مقاولات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية في أنحاء الإمارات، من الشركة الإماراتية لمجموعة هندسية تعمل منذ 2018."
+      "en": "Interior fit-out, finishing works and electromechanical contracting across the United Arab Emirates — licensed in Dubai since 2022.",
+      "ar": "الديكور الداخلي والتشطيبات والمقاولات الكهروميكانيكية في أنحاء الإمارات — مرخّصة في دبي منذ 2022."
     }
   }
 }

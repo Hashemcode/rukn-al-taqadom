@@ -152,7 +152,8 @@ def head(lang, page, title, desc, a):
     canon = path_en if lang == "en" else path_ar
     ld = {
         "@context": "https://schema.org", "@type": "GeneralContractor",
-        "name": "Rukn Al Taqadom Construction & Engineering L.L.C", "alternateName": "ركن التقدم للمقاولات والهندسة",
+        "name": "Rukn Al Taqadum Contracting L.L.C", "alternateName": "ركن التقدم للمقاولات",
+        "foundingDate": "2022",
         "url": DOMAIN + "/", "logo": DOMAIN + "/assets/img/logo-dark.png",
         "email": EMAIL_1, "telephone": PHONE,
         "address": {"@type": "PostalAddress", "streetAddress": " ".join(_addr_en[:2]),
@@ -413,8 +414,8 @@ def page_index(lang, a):
 <section class="section">
   <div class="wrap">
     <div class="sec-head">
-      <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Every system<br>a building needs.', 'كل نظام<br>يحتاجه المبنى.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Air conditioning, power, water, fire protection and infrastructure: every system under one contract, so the programme answers to one team.', 'التكييف والطاقة والمياه والحماية من الحريق والبنية التحتية: كل نظام ضمن عقد واحد، ليبقى البرنامج الزمني مسؤولية فريق واحد.'))}</p>
+      <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Every trade<br>a finished space needs.', 'كل تخصص<br>يحتاجه المكان المكتمل.'))}</h2></div>
+      <p class="lead reveal" data-delay="1">{L(('Decoration, tiling, painting, carpentry, air-conditioning and electromechanical works: every trade under one contract, so the programme answers to one team.', 'الديكور والتبليط والدهانات والنجارة والتكييف والأعمال الكهروميكانيكية: كل تخصص ضمن عقد واحد، ليبقى البرنامج الزمني مسؤولية فريق واحد.'))}</p>
     </div>
     <div class="disciplines">
       <ul class="disc-list">{disc_items}</ul>
@@ -474,9 +475,9 @@ def page_index(lang, a):
     for key in ("showSectors", "showSteps", "showQuote", "showPartners"):
         body = re.sub(rf"<!--opt:{key}-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if H.get(key, True) else "", body, flags=re.S)
     body = re.sub(r"<!--opt:groupProjects-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if SHOW_GROUP_PROJECTS else "", body, flags=re.S)
-    title = L(("Rukn Al Taqadom | MEP, Fire Protection & Infrastructure Contractor | Dubai, UAE", "ركن التقدم | مقاولات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية | دبي، الإمارات"))
-    desc = L(("Dubai MEP and engineering contractor. Mechanical, electrical, plumbing, HVAC, firefighting, infrastructure and maintenance for hotels, hospitals, factories and residences across the UAE.",
-              "مقاول أنظمة كهروميكانيكية وهندسة في دبي. الأعمال الميكانيكية والكهربائية والسباكة والتكييف ومكافحة الحريق والبنية التحتية والصيانة للفنادق والمستشفيات والمصانع والمساكن في أنحاء الإمارات."))
+    title = L(("Rukn Al Taqadum | Fit-Out, Finishes & Electromechanical Contractor | Dubai", "ركن التقدم للمقاولات | الديكور والتشطيبات والأعمال الكهروميكانيكية | دبي"))
+    desc = L(("Dubai fit-out and electromechanical contractor. Decoration, tiling, painting, carpentry, air-conditioning, electrical fittings and building maintenance across the UAE.",
+              "مقاول ديكور وأعمال كهروميكانيكية في دبي. الديكور والتبليط والدهانات والنجارة والتكييف والتمديدات الكهربائية وصيانة المباني في أنحاء الإمارات."))
     return title, desc, body
 
 
@@ -588,8 +589,8 @@ def page_services(lang, a):
 {cta(lang)}
 </main>
 """
-    return (L(("Services | MEP, Fire Protection, Infrastructure & Maintenance | Rukn Al Taqadom", "الخدمات | الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة | ركن التقدم")),
-            L(("MEP works, infrastructure and utilities, firefighting and life safety, electrical and power, HVAC and ventilation, project management and maintenance.", "الأعمال الكهروميكانيكية والبنية التحتية ومكافحة الحريق وسلامة الأرواح والكهرباء والطاقة والتكييف والتهوية وإدارة المشاريع والصيانة.")), body)
+    return (L(("Services | Fit-Out, Finishes, HVAC & Electromechanical | Rukn Al Taqadum", "الخدمات | الديكور والتشطيبات والتكييف والأعمال الكهروميكانيكية | ركن التقدم")),
+            L(("Decoration design and implementation, tiling, painting, plaster, wallpaper, carpentry and steel works, air-conditioning, electromechanical equipment, electrical fittings and building maintenance.", "تصميم وتنفيذ الديكور والتبليط والدهانات والبلاستر وورق الجدران والنجارة والحدادة والتكييف والمعدات الكهروميكانيكية والتمديدات الكهربائية وصيانة المباني.")), body)
 
 
 def page_experience(lang, a):
@@ -701,7 +702,7 @@ def page_contact(lang, a):
 </main>
 """
     return (L(("Contact | Rukn Al Taqadom Construction & Engineering, Dubai", "تواصل معنا | ركن التقدم للمقاولات والهندسة، دبي")),
-            L(("Contact Rukn Al Taqadom in Dubai for MEP, fire protection, infrastructure and maintenance enquiries.", "تواصل مع ركن التقدم في دبي لاستفسارات الأنظمة الكهروميكانيكية والحماية من الحريق والبنية التحتية والصيانة.")), body)
+            L(("Contact Rukn Al Taqadum Contracting in Dubai for fit-out, finishing works, air-conditioning and maintenance enquiries.", "تواصل مع ركن التقدم للمقاولات في دبي لاستفسارات الديكور والتشطيبات والتكييف والصيانة.")), body)
 
 
 PAGES = {
