@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 SRC, DIST = ROOT / "src", ROOT / "dist"
-DOMAIN = "https://hashemcode.github.io/rukn-al-taqadom"
+DOMAIN = "https://www.ruknaltaqadom.com"
 
 CONTENT = ROOT / "content"
 
@@ -729,6 +729,7 @@ def build():
             html = head(lang, page, title, desc, a) + header(lang, page, a) + body + footer(lang, a)
             (out / page).write_text(html, encoding="utf-8")
     (DIST / ".nojekyll").write_text("")
+    (DIST / "CNAME").write_text(DOMAIN.split("//", 1)[1] + "\n")
     # the site used to serve Arabic from /ar/ - keep those links alive
     old_ar = DIST / "ar"
     old_ar.mkdir(parents=True, exist_ok=True)
