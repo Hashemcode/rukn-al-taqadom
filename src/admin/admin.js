@@ -51,7 +51,7 @@
       f_city: 'Head office city', h_city: 'Shown in the footer, on the About page and in Google results.',
       h_address: 'Press Enter to start a new line — the lines are kept on the website. The map uses the English address.',
       f_short: 'National Address short code', h_short: 'For example EKGC7334. Shown on the Contact page. Leave empty to hide.',
-      f_linkedin: 'LinkedIn link', f_facebook: 'Facebook link',
+      f_linkedin: 'LinkedIn link', f_instagram: 'Instagram link', f_facebook: 'Facebook link',
       u_name: 'Name', u_role: 'Role', role_editor: 'Editor — can edit website content', role_owner: 'Owner — can also add and remove admins',
       u_add: 'Add admin', u_temp: 'Temporary password (at least 8 characters)',
       u_added: 'Admin added. Share the email and temporary password with them privately.',
@@ -114,7 +114,7 @@
       f_city: 'مدينة المقر الرئيسي', h_city: 'تظهر أسفل الموقع وفي صفحة من نحن وفي نتائج جوجل.',
       h_address: 'اضغط Enter لبدء سطر جديد — تظهر الأسطر كما هي في الموقع. الخريطة تستخدم العنوان الإنجليزي.',
       f_short: 'رمز العنوان الوطني المختصر', h_short: 'مثل EKGC7334. يظهر في صفحة تواصل معنا. اتركه فارغاً لإخفائه.',
-      f_linkedin: 'رابط لينكدإن', f_facebook: 'رابط فيسبوك',
+      f_linkedin: 'رابط لينكدإن', f_instagram: 'رابط إنستغرام', f_facebook: 'رابط فيسبوك',
       u_name: 'الاسم', u_role: 'الصلاحية', role_editor: 'محرر — يمكنه تعديل محتوى الموقع', role_owner: 'مالك — يمكنه أيضاً إضافة وإزالة المشرفين',
       u_add: 'إضافة مشرف', u_temp: 'كلمة مرور مؤقتة (8 أحرف على الأقل)',
       u_added: 'تمت إضافة المشرف. شارك البريد وكلمة المرور المؤقتة معه بشكل خاص.',
@@ -268,6 +268,7 @@
     { type: 'text', key: 'shortAddress', label: 'f_short', hint: 'h_short' },
     { type: 'bi', key: 'hours', label: 'f_hours' },
     { type: 'text', key: 'linkedin', label: 'f_linkedin', input: 'url' },
+    { type: 'text', key: 'instagram', label: 'f_instagram', input: 'url' },
     { type: 'text', key: 'facebook', label: 'f_facebook', input: 'url' },
   ];
 
