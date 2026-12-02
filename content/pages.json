@@ -2,24 +2,24 @@
   "home": {
     "heroImage": "hero-plant.webp",
     "heroEyebrow": {
-      "en": "Electromechanical · HVAC · Electrical · Plumbing · Fire · Dubai, UAE",
-      "ar": "كهروميكانيكا · تكييف · كهرباء · سباكة · حريق وإنذار · دبي، الإمارات"
+      "en": "Air conditioning · Electrical · Plumbing · Fire · Electromechanical · Dubai",
+      "ar": "تكييف · كهرباء · سباكة · حريق وإنذار · أعمال كهروميكانيكية · دبي"
     },
     "heroLine1": {
-      "en": "We build",
-      "ar": "نبني"
+      "en": "We hand over",
+      "ar": "نُسلّم"
     },
     "heroLine2": {
-      "en": "the standard",
-      "ar": "المعيار الذي"
+      "en": "on time",
+      "ar": "في الموعد"
     },
     "heroLine3": {
-      "en": "Dubai expects",
-      "ar": "تستحقه دبي"
+      "en": "and to spec",
+      "ar": "وبالمواصفات"
     },
     "heroLead": {
-      "en": "Rukn Al Taqadum installs and maintains the systems a building runs on: electromechanical equipment, air conditioning, electrical works, plumbing, and firefighting and fire alarm systems, delivered across Dubai by one team.",
-      "ar": "تركّب ركن التقدم وتصون الأنظمة التي يقوم عليها المبنى: المعدات الكهروميكانيكية والتكييف والأعمال الكهربائية والسباكة وأنظمة مكافحة الحريق والإنذار، تنفذها في أنحاء دبي بفريق واحد."
+      "en": "We take on a building's systems in Dubai: air conditioning and ventilation, electrical, plumbing and drainage, firefighting and alarm, and electromechanical equipment. One team installs them, tests them and maintains them, and stays responsible after handover.",
+      "ar": "نتولّى أنظمة المبنى في دبي: التكييف والتهوية، والكهرباء، والسباكة والصرف الصحي، ومكافحة الحريق والإنذار، والمعدات الكهروميكانيكية. فريق واحد يركّب ويختبر ويصون، ويبقى مسؤولاً بعد التسليم."
     },
     "aboutTitle": {
       "en": "One contractor.",
@@ -31,16 +31,16 @@
     },
     "aboutText": [
       {
-        "en": "Rukn Al Taqadum Contracting L.L.C is a Dubai contractor delivering electromechanical works, air conditioning and ventilation, electrical works, plumbing and sanitary works, and firefighting and fire alarm systems.",
-        "ar": "ركن التقدم للمقاولات ش.ذ.م.م شركة مقاولات في دبي تنفذ الأعمال الكهروميكانيكية والتكييف والتهوية والأعمال الكهربائية وأعمال السباكة والصرف الصحي وأنظمة مكافحة الحريق والإنذار."
+        "en": "Rukn Al Taqadum Contracting is a Dubai contractor working in air conditioning, electrical, plumbing, firefighting systems and electromechanical equipment.",
+        "ar": "ركن التقدم للمقاولات شركة مقاولات مقرّها دبي، تعمل في التكييف والكهرباء والسباكة وأنظمة مكافحة الحريق والمعدات الكهروميكانيكية."
       },
       {
-        "en": "Established in Dubai in 2022, the company works across the Emirates and shares engineering teams and suppliers with Advanced Engineering House, the group's Saudi contractor operating since 2018.",
-        "ar": "تأسست الشركة في دبي عام 2022 وتعمل في أنحاء الإمارات، وتتشارك الفرق الهندسية والموردين مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية العاملة منذ 2018."
+        "en": "Established in Dubai in 2022 and working across the Emirates, with the record of Advanced Engineering House, the group's Saudi company since 2018, behind it: the same engineers, the same suppliers.",
+        "ar": "تأسست في دبي عام 2022، وتعمل في أنحاء الإمارات، ووراءها سجل بيت الهندسة المتقدمة، شركة المجموعة في السعودية منذ 2018: المهندسون أنفسهم والموردون أنفسهم."
       },
       {
-        "en": "Every client arrives with different constraints: a programme, a budget, an operating building that cannot stop. Our job is to absorb those constraints and still hand over on time.",
-        "ar": "يأتي كل عميل بقيود مختلفة: برنامج زمني، أو ميزانية، أو مبنى تشغيلي لا يمكن إيقافه. مهمتنا استيعاب هذه القيود والتسليم في الموعد رغمها."
+        "en": "Every project has its pressure: a date that cannot slip, a budget counted to the dirham, an occupied building that cannot be shut down. Our job is to work inside that and still hand over on our date.",
+        "ar": "لكل مشروع ضغطه: موعد لا يقبل التأخير، أو ميزانية محسوبة بالدرهم، أو مبنى قائم لا يمكن إيقاف العمل فيه. دورنا أن نعمل ضمن هذه الظروف، ونُسلّم في موعدنا."
       }
     ],
     "aboutImage": "mep-ceiling.webp",
@@ -51,8 +51,8 @@
           "ar": "المعاينة والتسعير"
         },
         "text": {
-          "en": "We study the drawings and the site, then price the work line by line, so there are no surprises later.",
-          "ar": "ندرس المخططات والموقع، ثم نسعّر الأعمال بنداً بنداً، دون مفاجآت لاحقاً."
+          "en": "We study the drawings and visit the site, then price the work line by line. No surprises after the contract is signed.",
+          "ar": "ندرس المخططات ونزور الموقع، ثم نُسعّر بنداً بنداً. لا مفاجآت بعد توقيع العقد."
         }
       },
       {
@@ -61,8 +61,8 @@
           "ar": "التخطيط والاعتماد"
         },
         "text": {
-          "en": "Shop drawings, method statements, materials and authority approvals are settled before work starts.",
-          "ar": "تُنجز المخططات التنفيذية وطرق التنفيذ والمواد واعتمادات الجهات قبل بدء العمل."
+          "en": "We finish the shop drawings, method statements, material submittals and authority approvals before work starts.",
+          "ar": "نُنهي المخططات التنفيذية وطرق التنفيذ واعتماد المواد والجهات الرسمية قبل أن يبدأ التنفيذ."
         }
       },
       {
@@ -71,8 +71,8 @@
           "ar": "التنفيذ"
         },
         "text": {
-          "en": "Systems are installed, tested and balanced by one team, with quality and safety checked on site.",
-          "ar": "يتولى فريق واحد تركيب الأنظمة واختبارها وموازنتها، مع مراقبة الجودة والسلامة في الموقع."
+          "en": "One team installs, tests and balances, with a resident supervisor on quality and safety every day.",
+          "ar": "فريق واحد يُركّب ويختبر ويوازن، ومشرف مقيم يتابع الجودة والسلامة كل يوم."
         }
       },
       {
@@ -81,14 +81,14 @@
           "ar": "التسليم والصيانة"
         },
         "text": {
-          "en": "Testing, handover and documentation, then a maintenance contract if you want the asset protected.",
-          "ar": "الاختبار والتسليم والتوثيق، ثم عقد صيانة إن أردت حماية الأصل."
+          "en": "We test, hand over and document, then stay on a maintenance contract if you want us to.",
+          "ar": "نختبر ونُسلّم ونُوثّق، ثم نبقى على عقد صيانة إن أردت."
         }
       }
     ],
     "quote": {
-      "en": "We would rather lose a tender than lose a client's trust on a programme we cannot hold. What we price is what we build, and what we build is what we stand behind.",
-      "ar": "نفضّل خسارة مناقصة على خسارة ثقة عميل ببرنامج زمني لا نستطيع الالتزام به. ما نسعّره هو ما ننفّذه، وما ننفّذه نقف خلفه."
+      "en": "We would rather lose a tender than promise a programme we cannot hold. What we price is what we build, and what we build we stand behind.",
+      "ar": "نفضّل أن نخسر مناقصة على أن نَعِد ببرنامج زمني لا نقدر عليه. ما نُسعّره نُنفّذه، وما نُنفّذه نقف خلفه."
     },
     "quoteBy": {
       "en": "Rukn Al Taqadum management",
@@ -110,8 +110,8 @@
       "ar": "التقدم."
     },
     "heroLead": {
-      "en": "A Dubai contractor delivering electromechanical, air conditioning, electrical, plumbing and fire systems, installed and maintained by one accountable team.",
-      "ar": "مقاول في دبي ينفذ الأعمال الكهروميكانيكية والتكييف والكهرباء والسباكة وأنظمة الحريق، تركيباً وصيانة بفريق واحد مسؤول."
+      "en": "A Dubai contractor handling air conditioning, electrical, plumbing, fire systems and electromechanical equipment: installed, tested and maintained by one team, so you know who to hold to account.",
+      "ar": "مقاول في دبي يتولّى التكييف والكهرباء والسباكة وأنظمة الحريق والمعدات الكهروميكانيكية: تركيباً واختباراً وصيانة، بفريق واحد تعرف من تُحاسب فيه."
     },
     "storyTitle": {
       "en": "Based in Dubai.",
@@ -127,12 +127,12 @@
         "ar": "ركن التقدم للمقاولات ش.ذ.م.م مرخّصة من دائرة الاقتصاد والسياحة في دبي (رخصة رقم 1013459) وتعمل في أنحاء الإمارات العربية المتحدة."
       },
       {
-        "en": "The company shares engineering teams and suppliers with Advanced Engineering House, the group's Saudi contractor established in 2018.",
-        "ar": "تتشارك الشركة الفرق الهندسية والموردين مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية التي تأسست عام 2018."
+        "en": "We share engineers, suppliers and the same way of working with Advanced Engineering House, the group's Saudi company since 2018.",
+        "ar": "نشترك مع بيت الهندسة المتقدمة، شركة المجموعة في السعودية منذ 2018، في المهندسين والموردين وطريقة العمل نفسها."
       },
       {
-        "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations, fuel stations, gyms and private homes: work where the mechanical and electrical systems matter as much as the walls around them.",
-        "ar": "ويحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء ومحطات الوقود والأندية الرياضية والمنازل الخاصة: أعمال تكون فيها الأنظمة الميكانيكية والكهربائية بأهمية الجدران المحيطة بها."
+        "en": "Our team's experience comes from the group's projects: hospitals, hotels, factories, power stations, fuel stations, clubs and private homes. Work nobody sees, and everybody notices the moment it stops.",
+        "ar": "خبرة فريقنا جاءت من مشاريع المجموعة: مستشفيات وفنادق ومصانع ومحطات كهرباء ومحطات وقود وأندية ومنازل خاصة. أعمال لا يراها أحد، ويشعر بها الجميع لحظة تتوقف."
       }
     ],
     "storyImage": "mep-pipes.webp",
@@ -143,8 +143,8 @@
           "ar": "الالتزام بالبرنامج"
         },
         "text": {
-          "en": "A handover date is a commercial commitment, not an aspiration. We sequence the work so it survives contact with the site.",
-          "ar": "موعد التسليم التزام تجاري لا أمنية. ننظّم تسلسل الأعمال ليصمد أمام واقع الموقع."
+          "en": "A handover date is a promise, not a wish. We sequence the work around what the site actually allows, not around the paper programme.",
+          "ar": "موعد التسليم وعد، لا أمنية. نُرتّب تسلسل الأعمال على ما يسمح به الموقع فعلاً، لا على ما يبدو جميلاً على الورق."
         }
       },
       {
@@ -153,24 +153,24 @@
           "ar": "نسعّر ما هو مرسوم"
         },
         "text": {
-          "en": "Every line of the specification is analysed before it is quoted, so the contract value holds through to completion.",
-          "ar": "يُحلَّل كل بند في المواصفات قبل تسعيره، لتبقى قيمة العقد ثابتة حتى الإنجاز."
+          "en": "We study every line of the specification before we price it, so the contract value holds to handover.",
+          "ar": "ندرس كل بند في المواصفات قبل أن نُسعّره، فيبقى سعر العقد كما هو حتى التسليم."
         }
       },
       {
         "title": {
           "en": "Build it to be maintained",
-          "ar": "نبني ليسهل صيانته"
+          "ar": "ننفّذ ليسهل صيانته"
         },
         "text": {
-          "en": "Access, routing and serviceability are decided during construction, because the building has to be operated for decades.",
-          "ar": "تُحسم مسارات الوصول والخدمة أثناء التنفيذ، لأن المبنى سيُشغَّل لعقود."
+          "en": "We settle access and service routes while we build, because the building has to run for years after we leave.",
+          "ar": "نُحدّد مسارات الوصول والصيانة أثناء التنفيذ، لأن المبنى سيبقى يعمل سنوات طويلة بعد أن نغادره."
         }
       }
     ],
     "quote": {
-      "en": "Our success comes from the people on site: the engineers, supervisors and skilled crews who deliver the work every day. We are committed to giving clients the same standard on every project, current and future.",
-      "ar": "نجاحنا يأتي من الأفراد في الموقع: المهندسين والمشرفين والفنيين المهرة الذين ينفذون العمل يومياً. ونلتزم بتقديم المستوى نفسه لعملائنا في كل مشروع، حالياً ومستقبلاً."
+      "en": "Our success is made by the site team: the engineers, supervisors and technicians who do the work every day. What we give one client, we give every client, on every project.",
+      "ar": "نجاحنا صنعه فريق الموقع: المهندسون والمشرفون والفنيون الذين يُنفّذون العمل كل يوم. وما نقدّمه لعميل، نقدّمه لكل عميل، في كل مشروع."
     },
     "quoteBy": {
       "en": "Rukn Al Taqadum management",
@@ -193,8 +193,8 @@
       "ar": "بعقد واحد."
     },
     "heroLead": {
-      "en": "Electromechanical works, air conditioning and ventilation, electrical works, plumbing and sanitary works, and firefighting and fire alarm systems.",
-      "ar": "الأعمال الكهروميكانيكية، والتكييف والتهوية، والأعمال الكهربائية، وأعمال السباكة والصرف الصحي، وأنظمة مكافحة الحريق والإنذار."
+      "en": "Five trades, one team: air conditioning and ventilation, electrical, plumbing and drainage, firefighting and alarm, and electromechanical works.",
+      "ar": "خمسة تخصصات يُنفّذها فريق واحد: التكييف والتهوية، والكهرباء، والسباكة والصرف الصحي، ومكافحة الحريق والإنذار، والأعمال الكهروميكانيكية."
     }
   },
   "projects": {
@@ -208,8 +208,8 @@
       "ar": "المجموعة."
     },
     "heroLead": {
-      "en": "Our team brings experience from group projects across hospitals, hotels, factories, power stations and private homes. Rukn Al Taqadum's own UAE projects will be listed here as they are completed.",
-      "ar": "يحمل فريقنا خبرة من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة. وستُعرض هنا مشاريع ركن التقدم في الإمارات عند إنجازها."
+      "en": "Our team's experience comes from the group's projects in hospitals, hotels, factories, power stations and private homes. Our own UAE projects will appear here as we finish them.",
+      "ar": "خبرة فريقنا جاءت من مشاريع المجموعة في المستشفيات والفنادق والمصانع ومحطات الكهرباء والمنازل الخاصة. ومشاريعنا في الإمارات سنعرضها هنا أولاً بأول."
     }
   },
   "contact": {
@@ -223,8 +223,8 @@
       "ar": "في الإمارات."
     },
     "heroLead": {
-      "en": "Send us the drawings or just the idea, and an engineer will get back to you.",
-      "ar": "أرسل لنا المخططات أو الفكرة فقط، وسيتواصل معك أحد مهندسينا."
+      "en": "Send the drawings, or describe the idea in two lines, and an engineer from our team will get back to you.",
+      "ar": "أرسل المخططات، أو اشرح الفكرة في سطرين، ويتواصل معك مهندس من فريقنا."
     }
   },
   "footer": {
@@ -237,8 +237,8 @@
       "ar": "يبدأ هنا."
     },
     "tagline": {
-      "en": "Electromechanical, air conditioning, electrical, plumbing and fire systems contracting in Dubai, United Arab Emirates, since 2022.",
-      "ar": "مقاولات الأعمال الكهروميكانيكية والتكييف والكهرباء والسباكة وأنظمة الحريق في دبي، الإمارات العربية المتحدة، منذ 2022."
+      "en": "Air conditioning, electrical, plumbing, firefighting and electromechanical contracting. Dubai, United Arab Emirates, since 2022.",
+      "ar": "مقاولات التكييف والكهرباء والسباكة ومكافحة الحريق والأعمال الكهروميكانيكية. دبي، الإمارات العربية المتحدة، منذ 2022."
     }
   }
 }
