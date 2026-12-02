@@ -2,8 +2,8 @@
   "home": {
     "heroImage": "hero-plant.webp",
     "heroEyebrow": {
-      "en": "Fit-Out · Finishes · Electromechanical · Dubai, UAE",
-      "ar": "ديكور · تشطيبات · أعمال كهروميكانيكية · دبي، الإمارات"
+      "en": "Electromechanical · HVAC · Electrical · Plumbing · Fire · Dubai, UAE",
+      "ar": "كهروميكانيكا · تكييف · كهرباء · سباكة · حريق وإنذار · دبي، الإمارات"
     },
     "heroLine1": {
       "en": "We build",
@@ -18,8 +18,8 @@
       "ar": "تستحقه دبي"
     },
     "heroLead": {
-      "en": "Rukn Al Taqadum delivers interior fit-out, finishing works and electromechanical installation across Dubai: decoration, tiling, painting, carpentry, air-conditioning and building maintenance, under one licence and one team.",
-      "ar": "تنفذ ركن التقدم أعمال الديكور الداخلي والتشطيبات والتركيبات الكهروميكانيكية في أنحاء دبي: الديكور والتبليط والدهانات والنجارة والتكييف وصيانة المباني، برخصة واحدة وفريق واحد."
+      "en": "Rukn Al Taqadum installs and maintains the systems a building runs on: electromechanical equipment, air conditioning, electrical works, plumbing, and firefighting and fire alarm systems, delivered across Dubai by one team.",
+      "ar": "تركّب ركن التقدم وتصون الأنظمة التي يقوم عليها المبنى: المعدات الكهروميكانيكية والتكييف والأعمال الكهربائية والسباكة وأنظمة مكافحة الحريق والإنذار، تنفذها في أنحاء دبي بفريق واحد."
     },
     "aboutTitle": {
       "en": "One contractor.",
@@ -31,8 +31,8 @@
     },
     "aboutText": [
       {
-        "en": "Rukn Al Taqadum Contracting L.L.C is a Dubai contractor licensed for interior fit-out and decoration, finishing works, electromechanical installation and building maintenance.",
-        "ar": "ركن التقدم للمقاولات ش.ذ.م.م شركة مقاولات في دبي مرخصة لأعمال الديكور الداخلي والتشطيبات والتركيبات الكهروميكانيكية وصيانة المباني."
+        "en": "Rukn Al Taqadum Contracting L.L.C is a Dubai contractor delivering electromechanical works, air conditioning and ventilation, electrical works, plumbing and sanitary works, and firefighting and fire alarm systems.",
+        "ar": "ركن التقدم للمقاولات ش.ذ.م.م شركة مقاولات في دبي تنفذ الأعمال الكهروميكانيكية والتكييف والتهوية والأعمال الكهربائية وأعمال السباكة والصرف الصحي وأنظمة مكافحة الحريق والإنذار."
       },
       {
         "en": "Established in Dubai in 2022, the company works across the Emirates and shares engineering teams and suppliers with Advanced Engineering House, the group's Saudi contractor operating since 2018.",
@@ -71,8 +71,8 @@
           "ar": "التنفيذ"
         },
         "text": {
-          "en": "Finishes and services are sequenced by one team, with quality and safety checked on site.",
-          "ar": "يُنظَّم تسلسل التشطيبات والخدمات بفريق واحد، مع مراقبة الجودة والسلامة في الموقع."
+          "en": "Systems are installed, tested and balanced by one team, with quality and safety checked on site.",
+          "ar": "يتولى فريق واحد تركيب الأنظمة واختبارها وموازنتها، مع مراقبة الجودة والسلامة في الموقع."
         }
       },
       {
@@ -110,8 +110,8 @@
       "ar": "التقدم."
     },
     "heroLead": {
-      "en": "A Dubai contractor licensed for fit-out, finishing works, electromechanical installation and maintenance, delivered by one accountable team.",
-      "ar": "مقاول في دبي مرخّص لأعمال الديكور والتشطيبات والتركيبات الكهروميكانيكية والصيانة، ينفذها فريق واحد مسؤول."
+      "en": "A Dubai contractor delivering electromechanical, air conditioning, electrical, plumbing and fire systems, installed and maintained by one accountable team.",
+      "ar": "مقاول في دبي ينفذ الأعمال الكهروميكانيكية والتكييف والكهرباء والسباكة وأنظمة الحريق، تركيباً وصيانة بفريق واحد مسؤول."
     },
     "storyTitle": {
       "en": "Based in Dubai.",
@@ -193,8 +193,8 @@
       "ar": "بعقد واحد."
     },
     "heroLead": {
-      "en": "Fit-out and decoration, finishing works, carpentry and steel, air-conditioning, electromechanical installation, electrical fittings and building maintenance.",
-      "ar": "الديكور والتشطيبات وأعمال النجارة والحدادة والتكييف والتركيبات الكهروميكانيكية والتمديدات الكهربائية وصيانة المباني."
+      "en": "Electromechanical works, air conditioning and ventilation, electrical works, plumbing and sanitary works, and firefighting and fire alarm systems.",
+      "ar": "الأعمال الكهروميكانيكية، والتكييف والتهوية، والأعمال الكهربائية، وأعمال السباكة والصرف الصحي، وأنظمة مكافحة الحريق والإنذار."
     }
   },
   "projects": {
@@ -237,8 +237,8 @@
       "ar": "يبدأ هنا."
     },
     "tagline": {
-      "en": "Interior fit-out, finishing works and electromechanical contracting across the United Arab Emirates, licensed in Dubai since 2022.",
-      "ar": "الديكور الداخلي والتشطيبات والمقاولات الكهروميكانيكية في أنحاء الإمارات، مرخّصة في دبي منذ 2022."
+      "en": "Electromechanical, air conditioning, electrical, plumbing and fire systems contracting in Dubai, United Arab Emirates, since 2022.",
+      "ar": "مقاولات الأعمال الكهروميكانيكية والتكييف والكهرباء والسباكة وأنظمة الحريق في دبي، الإمارات العربية المتحدة، منذ 2022."
     }
   }
 }

@@ -414,8 +414,8 @@ def page_index(lang, a):
 <section class="section">
   <div class="wrap">
     <div class="sec-head">
-      <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Every trade<br>a finished space needs.', 'كل تخصص<br>يحتاجه المكان المكتمل.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Decoration, tiling, painting, carpentry, air-conditioning and electromechanical works: every trade under one contract, so the programme answers to one team.', 'الديكور والتبليط والدهانات والنجارة والتكييف والأعمال الكهروميكانيكية: كل تخصص ضمن عقد واحد، ليبقى البرنامج الزمني مسؤولية فريق واحد.'))}</p>
+      <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Every system<br>a building runs on.', 'كل نظام<br>يقوم عليه المبنى.'))}</h2></div>
+      <p class="lead reveal" data-delay="1">{L(('Electromechanical, air conditioning, electrical, plumbing and fire systems: every trade under one contract, so the programme answers to one team.', 'الأعمال الكهروميكانيكية والتكييف والكهرباء والسباكة وأنظمة الحريق: كل تخصص ضمن عقد واحد، ليبقى البرنامج الزمني مسؤولية فريق واحد.'))}</p>
     </div>
     <div class="disciplines">
       <ul class="disc-list">{disc_items}</ul>
@@ -428,7 +428,7 @@ def page_index(lang, a):
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('Sectors', 'القطاعات'))}</span><h2 class="display h2">{L(('Where our work lives.', 'حيث تعمل أنظمتنا.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Hospitals that cannot close. Factories where downtime is costly. Hotels where the finish is the product.', 'مستشفيات لا يمكن إغلاقها. مصانع يكون فيها التوقف مكلفاً. فنادق يكون فيها التشطيب هو المنتج.'))}</p>
+      <p class="lead reveal" data-delay="1">{L(('Hospitals that cannot close. Factories where downtime is costly. Hotels where a failed system is noticed the same hour.', 'مستشفيات لا يمكن إغلاقها. مصانع يكون فيها التوقف مكلفاً. فنادق يُلاحَظ فيها أي خلل في النظام خلال ساعة.'))}</p>
     </div>
     {sectors_html(lang)}
   </div>
@@ -475,9 +475,9 @@ def page_index(lang, a):
     for key in ("showSectors", "showSteps", "showQuote", "showPartners"):
         body = re.sub(rf"<!--opt:{key}-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if H.get(key, True) else "", body, flags=re.S)
     body = re.sub(r"<!--opt:groupProjects-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if SHOW_GROUP_PROJECTS else "", body, flags=re.S)
-    title = L(("Rukn Al Taqadum | Fit-Out, Finishes & Electromechanical Contractor | Dubai", "ركن التقدم للمقاولات | الديكور والتشطيبات والأعمال الكهروميكانيكية | دبي"))
-    desc = L(("Dubai fit-out and electromechanical contractor. Decoration, tiling, painting, carpentry, air-conditioning, electrical fittings and building maintenance across the UAE.",
-              "مقاول ديكور وأعمال كهروميكانيكية في دبي. الديكور والتبليط والدهانات والنجارة والتكييف والتمديدات الكهربائية وصيانة المباني في أنحاء الإمارات."))
+    title = L(("Rukn Al Taqadum | Electromechanical, HVAC, Electrical & Fire Contractor | Dubai", "ركن التقدم للمقاولات | الكهروميكانيك والتكييف والكهرباء والحريق | دبي"))
+    desc = L(("Dubai electromechanical contractor. Air conditioning, electrical works, plumbing, and firefighting and fire alarm systems, installed and maintained across the UAE.",
+              "مقاول أعمال كهروميكانيكية في دبي. التكييف والأعمال الكهربائية والسباكة وأنظمة مكافحة الحريق والإنذار، تركيباً وصيانة في أنحاء الإمارات."))
     return title, desc, body
 
 
@@ -551,7 +551,7 @@ def page_about(lang, a):
     body = re.sub(r"<!--opt:showQuote-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if P.get("showQuote", True) else "", body, flags=re.S)
     body = re.sub(r"<!--opt:groupProjects-->(.*?)<!--/opt-->", (lambda m: m.group(1)) if SHOW_GROUP_PROJECTS else "", body, flags=re.S)
     return (L(("About Us | Rukn Al Taqadum Contracting", "من نحن | ركن التقدم للمقاولات")),
-            L(("Dubai-based MEP and engineering contractor, the UAE company of an engineering group working since 2018.", "مقاول أنظمة كهروميكانيكية وهندسة مقره دبي، وهو الشركة الإماراتية لمجموعة هندسية تعمل منذ 2018.")), body)
+            L(("Dubai electromechanical contractor: air conditioning, electrical, plumbing and fire systems, delivered by one accountable team.", "مقاول أعمال كهروميكانيكية في دبي: التكييف والكهرباء والسباكة وأنظمة الحريق، ينفذها فريق واحد مسؤول.")), body)
 
 
 def page_services(lang, a):
@@ -589,8 +589,8 @@ def page_services(lang, a):
 {cta(lang)}
 </main>
 """
-    return (L(("Services | Fit-Out, Finishes, HVAC & Electromechanical | Rukn Al Taqadum", "الخدمات | الديكور والتشطيبات والتكييف والأعمال الكهروميكانيكية | ركن التقدم")),
-            L(("Decoration design and implementation, tiling, painting, plaster, wallpaper, carpentry and steel works, air-conditioning, electromechanical equipment, electrical fittings and building maintenance.", "تصميم وتنفيذ الديكور والتبليط والدهانات والبلاستر وورق الجدران والنجارة والحدادة والتكييف والمعدات الكهروميكانيكية والتمديدات الكهربائية وصيانة المباني.")), body)
+    return (L(("Services | Electromechanical, HVAC, Electrical, Plumbing & Fire | Rukn Al Taqadum", "الخدمات | الكهروميكانيك والتكييف والكهرباء والسباكة والحريق | ركن التقدم")),
+            L(("Electromechanical works, air conditioning and ventilation, electrical works, plumbing and sanitary works, and firefighting and fire alarm systems.", "الأعمال الكهروميكانيكية، والتكييف والتهوية، والأعمال الكهربائية، وأعمال السباكة والصرف الصحي، وأنظمة مكافحة الحريق والإنذار.")), body)
 
 
 def page_experience(lang, a):
@@ -602,7 +602,7 @@ def page_experience(lang, a):
   <div class="wrap">
     <div class="sec-head">
       <div class="reveal"><span class="eyebrow">{L(('Sectors', 'القطاعات'))}</span><h2 class="display h2">{L(('Where our team<br>has worked.', 'حيث عمل<br>فريقنا.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Hospitals that cannot close. Factories where downtime is costly. Hotels where the finish is the product.', 'مستشفيات لا يمكن إغلاقها. مصانع يكون فيها التوقف مكلفاً. فنادق يكون فيها التشطيب هو المنتج.'))}</p>
+      <p class="lead reveal" data-delay="1">{L(('Hospitals that cannot close. Factories where downtime is costly. Hotels where a failed system is noticed the same hour.', 'مستشفيات لا يمكن إغلاقها. مصانع يكون فيها التوقف مكلفاً. فنادق يُلاحَظ فيها أي خلل في النظام خلال ساعة.'))}</p>
     </div>
     {sectors_html(lang)}
   </div>
@@ -702,7 +702,7 @@ def page_contact(lang, a):
 </main>
 """
     return (L(("Contact | Rukn Al Taqadum Contracting, Dubai", "تواصل معنا | ركن التقدم للمقاولات، دبي")),
-            L(("Contact Rukn Al Taqadum Contracting in Dubai for fit-out, finishing works, air-conditioning and maintenance enquiries.", "تواصل مع ركن التقدم للمقاولات في دبي لاستفسارات الديكور والتشطيبات والتكييف والصيانة.")), body)
+            L(("Contact Rukn Al Taqadum Contracting in Dubai for electromechanical, air conditioning, electrical, plumbing and fire system enquiries.", "تواصل مع ركن التقدم للمقاولات في دبي لاستفسارات الأعمال الكهروميكانيكية والتكييف والكهرباء والسباكة وأنظمة الحريق.")), body)
 
 
 PAGES = {
