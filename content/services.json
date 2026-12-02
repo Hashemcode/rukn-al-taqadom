@@ -12,8 +12,8 @@
       "ar": "التركيب · الاختبار · الصيانة"
     },
     "summary": {
-      "en": "We install electromechanical equipment and keep it running: from delivery on site to testing and handover.",
-      "ar": "نُركّب المعدات الكهروميكانيكية ونُبقيها تعمل: من استلامها في الموقع حتى اختبارها وتسليمها."
+      "en": "Pumps, motors and air handling units are what keep a building working. We install them, test them and stay on their maintenance.",
+      "ar": "المضخات والمحركات ووحدات المناولة هي ما يُبقي المبنى يعمل. نُركّبها ونختبرها ونبقى على صيانتها."
     },
     "paragraphs": [
       {
@@ -65,8 +65,8 @@
       "ar": "المبردات · أنظمة VRF · مجاري الهواء"
     },
     "summary": {
-      "en": "We install air conditioning, ventilation and filtration systems, balance them, and stay on their maintenance.",
-      "ar": "نُركّب أنظمة التكييف والتهوية وتنقية الهواء، ونُوازنها، ونبقى على صيانتها."
+      "en": "Cooling is not judged on handover day. It is judged on the hottest day of the year. We install it, balance it and maintain it to hold up then.",
+      "ar": "لا يُحكم على التبريد يوم التسليم، بل في أشدّ أيام الصيف. نُركّب ونُوازن ونصون ليصمد وقتها."
     },
     "paragraphs": [
       {
@@ -118,8 +118,8 @@
       "ar": "التوزيع · الإنارة · الصيانة"
     },
     "summary": {
-      "en": "Power distribution, lighting, fittings and fixtures: installed and maintained to specification.",
-      "ar": "توزيع الكهرباء والإنارة والتمديدات والتركيبات: تركيباً وصيانة وفق المواصفات."
+      "en": "Electrical work either works or it does not, and there is nothing in between. Which is why we test every circuit and hand it over with its records.",
+      "ar": "الكهرباء إمّا أن تعمل أو لا تعمل، ولا منطقة بينهما. لذلك نختبر كل دائرة ونُسلّمها بتقاريرها."
     },
     "paragraphs": [
       {
@@ -171,13 +171,13 @@
       "ar": "التغذية · الصرف · الأطقم الصحية"
     },
     "summary": {
-      "en": "Water supply, drainage and sanitary fixtures: pipework, pumps, tanks and final fit.",
-      "ar": "تغذية المياه والصرف والأطقم الصحية: تمديدات ومضخات وخزانات وتركيب نهائي."
+      "en": "Nobody thinks about pipework until a stain shows on the ceiling below it. We pressure test the network before we close any part of it.",
+      "ar": "لا أحد يفكّر في المواسير حتى تظهر بقعة في سقف الطابق الذي تحتها. نختبر الشبكة بالضغط قبل أن نُغلق أي جزء منها."
     },
     "paragraphs": [
       {
-        "en": "We run hot and cold water, soil, waste and rainwater, install the pumps, tanks and heaters that serve them, and pressure test the network before we close any part of it.",
-        "ar": "نُمدّد المياه الباردة والساخنة والصرف الصحي ومياه الأمطار، ونُركّب المضخات والخزانات والسخانات التي تخدمها، ونختبر الشبكة بالضغط قبل أن نُغلق أي جزء منها."
+        "en": "We run hot and cold water, soil, waste and rainwater, and install the pumps, tanks and heaters that serve them.",
+        "ar": "نُمدّد المياه الباردة والساخنة والصرف الصحي ومياه الأمطار، ونُركّب المضخات والخزانات والسخانات التي تخدمها."
       },
       {
         "en": "We set the sanitary ware and fittings to the drawings and the finished floor levels, then flush the network, test it and hand it over clean.",
@@ -224,8 +224,8 @@
       "ar": "المرشات · الكشف · الإنذار"
     },
     "summary": {
-      "en": "Firefighting and fire alarm systems: sprinklers, pumps, detection, alarm and emergency lighting.",
-      "ar": "أنظمة مكافحة الحريق والإنذار: مرشّات ومضخات وأجهزة كشف وإنذار وإنارة طوارئ."
+      "en": "A fire system may only work once in a building's life, and that once has to be right. We install it and test it zone by zone.",
+      "ar": "نظام الإنذار قد لا يعمل إلا مرة واحدة في عمر المبنى، ويجب أن تكون تلك المرة صحيحة. نُركّب ونختبر منطقة منطقة."
     },
     "paragraphs": [
       {

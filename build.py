@@ -414,8 +414,8 @@ def page_index(lang, a):
 <section class="section">
   <div class="wrap">
     <div class="sec-head">
-      <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Behind<br>the walls.', 'ما خلف<br>الجدران.'))}</h2></div>
-      <p class="lead reveal" data-delay="1">{L(('Air conditioning, electrical, plumbing, fire and electromechanical works under one contract, so the programme stays in one team\u2019s hands.', 'التكييف والكهرباء والسباكة والحريق والأعمال الكهروميكانيكية بعقد واحد، فيبقى البرنامج الزمني في يد فريق واحد.'))}</p>
+      <div class="reveal"><span class="eyebrow">{L(('What we do', 'ماذا نقدم'))}</span><h2 class="display h2">{L(('Five trades,<br>one team.', 'خمسة تخصصات،<br>فريق واحد.'))}</h2></div>
+      <p class="lead reveal" data-delay="1">{L(('Air conditioning, electrical, plumbing, fire and electromechanical works under one contract, so no trade waits on another and nobody is left pointing at the next contractor.', 'التكييف والكهرباء والسباكة والحريق والأعمال الكهروميكانيكية بعقد واحد، فلا ينتظر تخصص تخصصاً، ولا يُحيلك أحد على مقاول آخر.'))}</p>
     </div>
     <div class="disciplines">
       <ul class="disc-list">{disc_items}</ul>

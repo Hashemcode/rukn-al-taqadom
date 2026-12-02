@@ -6,20 +6,20 @@
       "ar": "تكييف · كهرباء · سباكة · حريق وإنذار · أعمال كهروميكانيكية · دبي"
     },
     "heroLine1": {
-      "en": "We hand over",
-      "ar": "نُسلّم"
+      "en": "What you don't see",
+      "ar": "ما لا تراه"
     },
     "heroLine2": {
-      "en": "on time",
-      "ar": "في الموعد"
+      "en": "in the building",
+      "ar": "في المبنى"
     },
     "heroLine3": {
-      "en": "and to spec",
-      "ar": "وبالمواصفات"
+      "en": "is our work",
+      "ar": "هو عملنا"
     },
     "heroLead": {
-      "en": "We take on a building's systems in Dubai: air conditioning and ventilation, electrical, plumbing and drainage, firefighting and alarm, and electromechanical equipment. One team installs them, tests them and maintains them, and stays responsible after handover.",
-      "ar": "نتولّى أنظمة المبنى في دبي: التكييف والتهوية، والكهرباء، والسباكة والصرف الصحي، ومكافحة الحريق والإنذار، والمعدات الكهروميكانيكية. فريق واحد يركّب ويختبر ويصون، ويبقى مسؤولاً بعد التسليم."
+      "en": "Behind the walls and ceilings run systems nobody thinks about, until the cooling gives out on the hottest day of the year, a distribution board trips, or an alarm that should have sounded stays silent. We install those systems in Dubai, we test them, and we stay on their maintenance.",
+      "ar": "خلف الجدران والأسقف أنظمة لا ينتبه لها أحد، حتى ينقطع التبريد في أشدّ أيام الصيف، أو تفصل لوحة كهرباء، أو يصمت جرس إنذار كان يجب أن يدقّ. نحن نُركّب هذه الأنظمة في دبي، ونختبرها، ونبقى على صيانتها."
     },
     "aboutTitle": {
       "en": "One contractor.",
@@ -31,8 +31,8 @@
     },
     "aboutText": [
       {
-        "en": "Rukn Al Taqadum Contracting is a Dubai contractor working in air conditioning, electrical, plumbing, firefighting systems and electromechanical equipment.",
-        "ar": "ركن التقدم للمقاولات شركة مقاولات مقرّها دبي، تعمل في التكييف والكهرباء والسباكة وأنظمة مكافحة الحريق والمعدات الكهروميكانيكية."
+        "en": "Rukn Al Taqadum Contracting is a Dubai contractor for air conditioning, electrical, plumbing, firefighting and electromechanical equipment: the work a building's daily operation rests on.",
+        "ar": "ركن التقدم للمقاولات شركة مقاولات مقرّها دبي، تتولّى التكييف والكهرباء والسباكة ومكافحة الحريق والمعدات الكهروميكانيكية: الأعمال التي يقوم عليها تشغيل المبنى كل يوم."
       },
       {
         "en": "Established in Dubai in 2022 and working across the Emirates, with the record of Advanced Engineering House, the group's Saudi company since 2018, behind it: the same engineers, the same suppliers.",
@@ -110,8 +110,8 @@
       "ar": "التقدم."
     },
     "heroLead": {
-      "en": "A Dubai contractor handling air conditioning, electrical, plumbing, fire systems and electromechanical equipment: installed, tested and maintained by one team, so you know who to hold to account.",
-      "ar": "مقاول في دبي يتولّى التكييف والكهرباء والسباكة وأنظمة الحريق والمعدات الكهروميكانيكية: تركيباً واختباراً وصيانة، بفريق واحد تعرف من تُحاسب فيه."
+      "en": "A Dubai contractor for the work that disappears behind the walls: air conditioning, electrical, plumbing, fire systems and electromechanical equipment. We install it, test it and maintain it, and you deal with one team throughout.",
+      "ar": "مقاول في دبي للأعمال التي تختفي خلف الجدران: التكييف والكهرباء والسباكة وأنظمة الحريق والمعدات الكهروميكانيكية. نُركّبها ونختبرها ونصونها، ويبقى أمامك فريق واحد تُحاسبه."
     },
     "storyTitle": {
       "en": "Based in Dubai.",
@@ -229,12 +229,12 @@
   },
   "footer": {
     "ctaLine1": {
-      "en": "Your next project",
-      "ar": "مشروعك القادم"
+      "en": "Send the drawing,",
+      "ar": "أرسل المخطط،"
     },
     "ctaLine2": {
-      "en": "starts here.",
-      "ar": "يبدأ هنا."
+      "en": "we take it from there.",
+      "ar": "ونتكفّل بالباقي."
     },
     "tagline": {
       "en": "Air conditioning, electrical, plumbing, firefighting and electromechanical contracting. Dubai, United Arab Emirates, since 2022.",
