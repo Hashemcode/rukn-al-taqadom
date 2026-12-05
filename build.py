@@ -537,7 +537,7 @@ def page_about(lang, a):
     <div class="sec-head"><div class="reveal"><span class="eyebrow">{L(('Offices', 'مكاتبنا'))}</span><h2 class="display h2">{L(('Find us.', 'تجدنا هنا.'))}</h2></div></div>
     <div class="offices">
       <div class="office reveal"><span class="tag">{L(('Head office', 'المقر الرئيسي'))}</span><h3>{L(CITY)}</h3><p>{addr(L)}</p><p style="margin-top:14px"><a class="ltr" href="tel:+{PHONE_RAW}">{PHONE}</a></p></div>
-      <div class="office reveal" data-delay="1"><span class="tag">{L(('Group office', 'مكتب المجموعة'))}</span><h3>{L(('Al Khobar', 'الخبر'))}</h3><p>{L(('Advanced Engineering House, Saudi Arabia', 'بيت الهندسة المتقدمة، المملكة العربية السعودية'))}</p><p style="margin-top:14px"><a href="mailto:{EMAIL_1}">{EMAIL_1}</a></p></div>
+      <div class="office reveal" data-delay="1"><span class="tag">{L(('Group office', 'مكتب المجموعة'))}</span><h3>{L(('Al Khobar', 'الخبر'))}</h3><p>{L(('Advanced Engineering House, Saudi Arabia', 'بيت الهندسة المتقدمة، المملكة العربية السعودية'))}</p><p style="margin-top:14px"><a href="mailto:info@house-engineering.com">info@house-engineering.com</a></p></div>
     </div>
   </div>
 </section>
